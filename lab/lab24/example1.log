@@ -1,0 +1,350 @@
+2023-11-27 10:37:55,248 INFO [default] Start BST<T>::BST() [with T = int]
+
+2023-11-27 10:37:55,248 INFO [default] End BST<T>::BST() [with T = int]
+
+2023-11-27 10:38:13,931 INFO [default] Option ichosen
+
+2023-11-27 10:38:13,931 INFO [default] Start bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,931 INFO [default] End bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,931 INFO [default] Returning: true
+ 
+2023-11-27 10:38:13,932 INFO [default] Option ichosen
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+
+2023-11-27 10:38:13,932 INFO [default] Option ichosen
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+
+2023-11-27 10:38:13,932 INFO [default] Option ichosen
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+
+2023-11-27 10:38:13,932 INFO [default] Option ichosen
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+
+2023-11-27 10:38:13,932 INFO [default] Option ichosen
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Start bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+2023-11-27 10:38:13,932 INFO [default] End bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,932 INFO [default] Returning: true
+
+2023-11-27 10:38:13,932 INFO [default] Option ichosen
+
+2023-11-27 10:38:13,933 INFO [default] Start bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,933 INFO [default] Start bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,933 INFO [default] Start bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,933 INFO [default] End bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,933 INFO [default] Returning: true
+2023-11-27 10:38:13,933 INFO [default] End bool BST<T>::insertSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:13,933 INFO [default] Returning: true
+2023-11-27 10:38:13,933 INFO [default] End bool BST<T>::insert(T) [with T = int]
+
+2023-11-27 10:38:13,933 INFO [default] Returning: true
+
+2023-11-27 10:38:16,043 INFO [default] Option pchosen
+
+2023-11-27 10:38:16,044 INFO [default] Start void BST<T>::print() [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:16,044 INFO [default] End void BST<T>::print() [with T = int]
+
+2023-11-27 10:38:20,898 INFO [default] Option cchosen
+
+2023-11-27 10:38:22,373 INFO [default] Start bool BST<T>::contains(T) [with T = int]
+
+2023-11-27 10:38:22,373 INFO [default] Start bool BST<T>::empty() [with T = int]
+
+2023-11-27 10:38:22,373 INFO [default] End bool BST<T>::empty() [with T = int]
+
+2023-11-27 10:38:22,373 INFO [default] Returning: false
+
+2023-11-27 10:38:22,373 INFO [default] Start bool BST<T>::containsSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:22,373 INFO [default] Start bool BST<T>::containsSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:22,373 INFO [default] Start bool BST<T>::containsSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:22,373 INFO [default] End bool BST<T>::containsSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:22,373 INFO [default] Returning: true
+
+2023-11-27 10:38:22,373 INFO [default] End bool BST<T>::containsSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:22,374 INFO [default] Returning:  true
+
+2023-11-27 10:38:22,374 INFO [default] End bool BST<T>::containsSubtree(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:22,374 INFO [default] Returning:  true
+
+2023-11-27 10:38:22,374 INFO [default] End bool BST<T>::contains(T) [with T = int]
+
+2023-11-27 10:38:22,374 INFO [default] Returning: true
+
+2023-11-27 10:38:23,979 INFO [default] Option dchosen
+
+2023-11-27 10:38:25,833 INFO [default] Start bool BST<T>::remove(T) [with T = int]
+
+2023-11-27 10:38:25,833 INFO [default] Start bool BST<T>::remove(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:25,833 INFO [default] Case 1 , no child nodes
+
+2023-11-27 10:38:25,833 INFO [default] deleting a node containing 20
+
+2023-11-27 10:38:25,833 INFO [default] End bool BST<T>::remove(BST<T>::TreeNode*, T) [with T = int]
+
+2023-11-27 10:38:25,833 INFO [default] Returning: true 
+
+2023-11-27 10:38:25,833 INFO [default] Returning: true
+
+2023-11-27 10:38:32,995 INFO [default] Option pchosen
+
+2023-11-27 10:38:32,995 INFO [default] Start void BST<T>::print() [with T = int]
+
+2023-11-27 10:38:32,995 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:32,995 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:32,996 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:32,996 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:32,996 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:32,996 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:32,996 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:32,996 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:32,996 INFO [default] Start void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:32,996 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:32,996 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:32,996 INFO [default] End void BST<T>::printSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:32,996 INFO [default] End void BST<T>::print() [with T = int]
+
+2023-11-27 10:38:35,763 INFO [default] Option ychosen
+
+2023-11-27 10:38:35,763 INFO [default] Start void BST<T>::preprint() [with T = int]
+
+2023-11-27 10:38:35,763 INFO [default] Start void BST<T>::preprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:35,763 INFO [default] Start void BST<T>::preprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:35,764 INFO [default] Start void BST<T>::preprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:35,764 INFO [default] End void BST<T>::preprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:35,764 INFO [default] End void BST<T>::preprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:35,764 INFO [default] Start void BST<T>::preprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:35,764 INFO [default] Start void BST<T>::preprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:35,764 INFO [default] End void BST<T>::preprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:35,764 INFO [default] Start void BST<T>::preprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:35,764 INFO [default] End void BST<T>::preprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:35,764 INFO [default] End void BST<T>::preprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:35,764 INFO [default] End void BST<T>::preprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:35,764 INFO [default] End void BST<T>::preprint() [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] Option zchosen
+
+2023-11-27 10:38:41,878 INFO [default] Start void BST<T>::postprint() [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] Start void BST<T>::postprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] Start void BST<T>::postprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] Start void BST<T>::postprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] End void BST<T>::postprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] End void BST<T>::postprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] Start void BST<T>::postprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] Start void BST<T>::postprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] End void BST<T>::postprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] Start void BST<T>::postprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] End void BST<T>::postprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] End void BST<T>::postprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:41,878 INFO [default] End void BST<T>::postprintSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:41,879 INFO [default] End void BST<T>::postprint() [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] Option xchosen
+
+2023-11-27 10:38:47,624 INFO [default] Start BST<T>::~BST() [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] calling deallocateSubtree  on the left node
+
+2023-11-27 10:38:47,624 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] calling deallocateSubtree  on the left node
+
+2023-11-27 10:38:47,624 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] calling deallocateSubtree  on the right node
+
+2023-11-27 10:38:47,624 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] calling deallocateSubtree  on the left node
+
+2023-11-27 10:38:47,624 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] calling deallocateSubtree  on the right node
+
+2023-11-27 10:38:47,624 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] End void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] End void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] calling deallocateSubtree  on the right node
+
+2023-11-27 10:38:47,624 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] calling deallocateSubtree  on the left node
+
+2023-11-27 10:38:47,624 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] calling deallocateSubtree  on the left node
+
+2023-11-27 10:38:47,624 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] calling deallocateSubtree  on the right node
+
+2023-11-27 10:38:47,624 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] End void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] calling deallocateSubtree  on the right node
+
+2023-11-27 10:38:47,624 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] calling deallocateSubtree  on the left node
+
+2023-11-27 10:38:47,624 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,624 INFO [default] calling deallocateSubtree  on the right node
+
+2023-11-27 10:38:47,625 INFO [default] Start void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,625 INFO [default] End void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,625 INFO [default] End void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,625 INFO [default] End void BST<T>::deallocateSubtree(BST<T>::TreeNode*) [with T = int]
+
+2023-11-27 10:38:47,625 INFO [default] End BST<T>::~BST() [with T = int]
+

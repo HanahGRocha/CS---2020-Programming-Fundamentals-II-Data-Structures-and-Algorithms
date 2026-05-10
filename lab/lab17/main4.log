@@ -1,0 +1,440 @@
+2023-10-25 18:38:37,695 INFO [default] Start: Queue<T>::Queue(unsigned int) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End Queue<T>::Queue(unsigned int) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Returning: 1
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Returning: 
+front_index:0
+back_index: 0
+capacity:10
+empty(): true
+full(): false
+memory usage 372
+
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Parameter: The
+
+2023-10-25 18:38:37,696 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Storing the value
+
+2023-10-25 18:38:37,696 INFO [default] Incrementing back_index
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Returning: true
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Parameter: queue
+
+2023-10-25 18:38:37,696 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Storing the value
+
+2023-10-25 18:38:37,696 INFO [default] Incrementing back_index
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Returning: true
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Parameter: is
+
+2023-10-25 18:38:37,696 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Storing the value
+
+2023-10-25 18:38:37,696 INFO [default] Incrementing back_index
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Returning: true
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Parameter: FIFO
+
+2023-10-25 18:38:37,696 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Storing the value
+
+2023-10-25 18:38:37,696 INFO [default] Incrementing back_index
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Returning: true
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Parameter: first
+
+2023-10-25 18:38:37,696 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Storing the value
+
+2023-10-25 18:38:37,696 INFO [default] Incrementing back_index
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Returning: true
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Parameter: in
+
+2023-10-25 18:38:37,696 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Storing the value
+
+2023-10-25 18:38:37,696 INFO [default] Incrementing back_index
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Returning: true
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Parameter: first
+
+2023-10-25 18:38:37,696 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Storing the value
+
+2023-10-25 18:38:37,696 INFO [default] Incrementing back_index
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Returning: true
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Parameter: out
+
+2023-10-25 18:38:37,696 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Storing the value
+
+2023-10-25 18:38:37,696 INFO [default] Incrementing back_index
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Returning: true
+
+2023-10-25 18:38:37,696 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Returning: false
+
+2023-10-25 18:38:37,696 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,696 INFO [default] Returning: 
+front_index:0
+back_index: 8
+capacity:10
+empty(): false
+full(): false
+memory usage 372
+data[0]: address: 0x55babb541278 value: The
+data[1]: address: 0x55babb541298 value: queue
+data[2]: address: 0x55babb5412b8 value: is
+data[3]: address: 0x55babb5412d8 value: FIFO
+data[4]: address: 0x55babb5412f8 value: first
+data[5]: address: 0x55babb541318 value: in
+data[6]: address: 0x55babb541338 value: first
+data[7]: address: 0x55babb541358 value: out
+
+
+2023-10-25 18:38:37,697 INFO [default] Start: int Queue<T>::size() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End int Queue<T>::size() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Parameter: of
+
+2023-10-25 18:38:37,697 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Storing the value
+
+2023-10-25 18:38:37,697 INFO [default] Incrementing back_index
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: true
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Parameter: sight
+
+2023-10-25 18:38:37,697 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Storing the value
+
+2023-10-25 18:38:37,697 INFO [default] Incrementing back_index
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: true
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Parameter: dont
+
+2023-10-25 18:38:37,697 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: false
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Parameter: add
+
+2023-10-25 18:38:37,697 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: false
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Parameter: these
+
+2023-10-25 18:38:37,697 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: false
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: false
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: true
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: false
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: true
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Parameter: It
+
+2023-10-25 18:38:37,697 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Storing the value
+
+2023-10-25 18:38:37,697 INFO [default] Incrementing back_index
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: true
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Parameter: works
+
+2023-10-25 18:38:37,697 INFO [default] Testing to see if the queue is full 
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Storing the value
+
+2023-10-25 18:38:37,697 INFO [default] Incrementing back_index
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: true
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: false
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: true
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: false
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: true
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: false
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: true
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Start: bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,697 INFO [default] Returning: false
+
+2023-10-25 18:38:37,697 INFO [default] End bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] Returning: true
+
+2023-10-25 18:38:37,698 INFO [default] Start: bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] Start: bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] Returning: false
+
+2023-10-25 18:38:37,698 INFO [default] End bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] Returning: true
+
+2023-10-25 18:38:37,698 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] Start: bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] Returning: false
+
+2023-10-25 18:38:37,698 INFO [default] Start: bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] Returning: 
+front_index:7
+back_index: 1
+capacity:10
+empty(): false
+full(): false
+memory usage 372
+data[7]: address: 0x55babb541358 value: out
+data[8]: address: 0x55babb541378 value: of
+data[9]: address: 0x55babb541398 value: sight
+data[10]: address: 0x55babb5413b8 value: It
+data[0]: address: 0x55babb541278 value: works
+
+
+2023-10-25 18:38:37,698 INFO [default] Start: int Queue<T>::size() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] End int Queue<T>::size() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] Start Queue<T>::~Queue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:37,698 INFO [default] End Queue<T>::~Queue() [with T = std::__cxx11::basic_string<char>]
+

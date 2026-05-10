@@ -1,0 +1,1570 @@
+2023-09-20 19:15:11,471 INFO [default] Start int Sort1(int*, int)
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,472 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,473 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,474 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,475 INFO [default] End int Sort1(int*, int)
+
+2023-09-20 19:15:11,475 INFO [default] Returning 380
+
+2023-09-20 19:15:11,475 INFO [default] Start int Sort2(int*, int)
+
+2023-09-20 19:15:11,475 INFO [default] starting a pass through the array from 0 to 19
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,475 INFO [default] starting a pass through the array from 0 to 18
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,475 INFO [default] starting a pass through the array from 0 to 17
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,475 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,476 INFO [default] starting a pass through the array from 0 to 16
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,476 INFO [default] starting a pass through the array from 0 to 15
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,476 INFO [default] starting a pass through the array from 0 to 14
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,476 INFO [default] starting a pass through the array from 0 to 13
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,476 INFO [default] starting a pass through the array from 0 to 12
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,476 INFO [default] starting a pass through the array from 0 to 11
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,476 INFO [default] starting a pass through the array from 0 to 10
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,476 INFO [default] starting a pass through the array from 0 to 9
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,476 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,477 INFO [default] starting a pass through the array from 0 to 8
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,477 INFO [default] starting a pass through the array from 0 to 7
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,477 INFO [default] starting a pass through the array from 0 to 6
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,477 INFO [default] starting a pass through the array from 0 to 5
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,477 INFO [default] starting a pass through the array from 0 to 4
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,477 INFO [default] starting a pass through the array from 0 to 3
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,477 INFO [default] starting a pass through the array from 0 to 2
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,477 INFO [default] starting a pass through the array from 0 to 1
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,477 INFO [default] End int Sort2(int*, int)
+
+2023-09-20 19:15:11,477 INFO [default] Returning 190
+
+2023-09-20 19:15:11,477 INFO [default] Start int Sort3(int*, int)
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 18 with position 19
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 17 with position 18
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 16 with position 17
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,477 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 15 with position 16
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 14 with position 15
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 13 with position 14
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 12 with position 13
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 11 with position 12
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 10 with position 11
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 9 with position 10
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 8 with position 9
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 7 with position 8
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 6 with position 7
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 5 with position 6
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,478 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,479 INFO [default] comparing position 4 with position 5
+
+2023-09-20 19:15:11,479 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,479 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,479 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,479 INFO [default] comparing position 3 with position 4
+
+2023-09-20 19:15:11,479 INFO [default] comparing position 0 with position 1
+
+2023-09-20 19:15:11,479 INFO [default] comparing position 1 with position 2
+
+2023-09-20 19:15:11,479 INFO [default] comparing position 2 with position 3
+
+2023-09-20 19:15:11,479 INFO [default] End int Sort3(int*, int)
+
+2023-09-20 19:15:11,479 INFO [default] Returning 187
+

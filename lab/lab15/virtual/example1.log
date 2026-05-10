@@ -1,0 +1,344 @@
+2023-10-17 21:07:59,708 INFO [default] Start: Shape::Shape()
+
+2023-10-17 21:07:59,708 INFO [default] End: Shape::Shape()
+
+2023-10-17 21:07:59,708 INFO [default] Start: Shape::Shape()
+
+2023-10-17 21:07:59,708 INFO [default] End: Shape::Shape()
+
+2023-10-17 21:07:59,708 INFO [default] Start: Line::Line(double)
+
+2023-10-17 21:07:59,708 INFO [default] Start: void Line::SetLength(double)
+
+2023-10-17 21:07:59,708 INFO [default] End: void Line::SetLength(double)
+
+2023-10-17 21:07:59,708 INFO [default] End: Line::Line(double)
+
+2023-10-17 21:07:59,708 INFO [default] Start: Shape::Shape()
+
+2023-10-17 21:07:59,708 INFO [default] End: Shape::Shape()
+
+2023-10-17 21:07:59,708 INFO [default] Start: Line::Line(double)
+
+2023-10-17 21:07:59,708 INFO [default] Start: void Line::SetLength(double)
+
+2023-10-17 21:07:59,708 INFO [default] End: void Line::SetLength(double)
+
+2023-10-17 21:07:59,708 INFO [default] End: Line::Line(double)
+
+2023-10-17 21:07:59,708 INFO [default] Start: Square::Square(double)
+
+2023-10-17 21:07:59,708 INFO [default] Start: void Line::SetLength(double)
+
+2023-10-17 21:07:59,708 INFO [default] End: void Line::SetLength(double)
+
+2023-10-17 21:07:59,708 INFO [default] End: Square::Square(double)
+
+2023-10-17 21:07:59,708 INFO [default] Start: Shape::Shape()
+
+2023-10-17 21:07:59,708 INFO [default] End: Shape::Shape()
+
+2023-10-17 21:07:59,708 INFO [default] Start: Line::Line(double)
+
+2023-10-17 21:07:59,708 INFO [default] Start: void Line::SetLength(double)
+
+2023-10-17 21:07:59,708 INFO [default] End: void Line::SetLength(double)
+
+2023-10-17 21:07:59,708 INFO [default] End: Line::Line(double)
+
+2023-10-17 21:07:59,708 INFO [default] Start: Square::Square(double)
+
+2023-10-17 21:07:59,708 INFO [default] Start: void Line::SetLength(double)
+
+2023-10-17 21:07:59,708 INFO [default] End: void Line::SetLength(double)
+
+2023-10-17 21:07:59,708 INFO [default] End: Square::Square(double)
+
+2023-10-17 21:07:59,708 INFO [default] Start: Cube::Cube(double)
+
+2023-10-17 21:07:59,708 INFO [default] Start: void Line::SetLength(double)
+
+2023-10-17 21:07:59,708 INFO [default] End: void Line::SetLength(double)
+
+2023-10-17 21:07:59,708 INFO [default] End: Cube::Cube(double)
+
+2023-10-17 21:07:59,708 INFO [default] Start: Shape::Shape()
+
+2023-10-17 21:07:59,709 INFO [default] End: Shape::Shape()
+
+2023-10-17 21:07:59,709 INFO [default] Start: Line::Line(double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: void Line::SetLength(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: void Line::SetLength(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: Line::Line(double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: Rectangle::Rectangle(double, double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: void Line::SetLength(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: void Line::SetLength(double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: void Rectangle::SetWidth(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: void Rectangle::SetWidth(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: Rectangle::Rectangle(double, double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: Shape::Shape()
+
+2023-10-17 21:07:59,709 INFO [default] End: Shape::Shape()
+
+2023-10-17 21:07:59,709 INFO [default] Start: Line::Line(double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: void Line::SetLength(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: void Line::SetLength(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: Line::Line(double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: Rectangle::Rectangle(double, double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: void Line::SetLength(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: void Line::SetLength(double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: void Rectangle::SetWidth(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: void Rectangle::SetWidth(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: Rectangle::Rectangle(double, double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: Rectangular_Prism::Rectangular_Prism(double, double, double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: void Line::SetLength(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: void Line::SetLength(double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: void Rectangle::SetWidth(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: void Rectangle::SetWidth(double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: void Rectangular_Prism::SetDepth(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: void Rectangular_Prism::SetDepth(double)
+
+2023-10-17 21:07:59,709 INFO [default] End: Rectangular_Prism::Rectangular_Prism(double, double, double)
+
+2023-10-17 21:07:59,709 INFO [default] Start: virtual std::string Cube::ToString()
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Cube::Area()
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Square::Area()
+
+2023-10-17 21:07:59,709 INFO [default] End: double Square::Area()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: 25
+
+2023-10-17 21:07:59,709 INFO [default] End: double Cube::Area()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: 150
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Cube::Volume()
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Square::Area()
+
+2023-10-17 21:07:59,709 INFO [default] End: double Square::Area()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: 25
+
+2023-10-17 21:07:59,709 INFO [default] End: double Cube::Volume()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: 125
+
+2023-10-17 21:07:59,709 INFO [default] End: virtual std::string Cube::ToString()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: Cube:
+Length: 5
+Area: 150
+Volume: 125
+
+
+2023-10-17 21:07:59,709 INFO [default] Start: virtual std::string Rectangular_Prism::ToString()
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Rectangular_Prism::Area()
+
+2023-10-17 21:07:59,709 INFO [default] End: double Rectangular_Prism::Area()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: 550
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Rectangular_Prism::Volume()
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Rectangle::Area()
+
+2023-10-17 21:07:59,709 INFO [default] End: double Rectangle::Area()
+
+2023-10-17 21:07:59,709 INFO [default] Returning:: 50
+
+2023-10-17 21:07:59,709 INFO [default] End: double Rectangular_Prism::Volume()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: 750
+
+2023-10-17 21:07:59,709 INFO [default] End: virtual std::string Rectangular_Prism::ToString()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: Rectangular_Prism:
+Length: 5
+Width: 10
+Depth: 15
+Area: 550
+Volume: 750
+
+
+2023-10-17 21:07:59,709 INFO [default] Start: virtual std::string Shape::ToString()
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Shape::Area()
+
+2023-10-17 21:07:59,709 INFO [default] End: double Shape::Area()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: 0
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Shape::Volume()
+
+2023-10-17 21:07:59,709 INFO [default] End: double Shape::Volume()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: 0
+
+2023-10-17 21:07:59,709 INFO [default] End: virtual std::string Shape::ToString()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: Shape:
+Area: 0
+Volume: 0
+
+
+2023-10-17 21:07:59,709 INFO [default] Start: virtual std::string Line::ToString()
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Shape::Area()
+
+2023-10-17 21:07:59,709 INFO [default] End: double Shape::Area()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: 0
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Shape::Volume()
+
+2023-10-17 21:07:59,709 INFO [default] End: double Shape::Volume()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: 0
+
+2023-10-17 21:07:59,709 INFO [default] End: virtual std::string Line::ToString()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: virtual std::string Line::ToString()
+
+2023-10-17 21:07:59,709 INFO [default] Start: virtual std::string Rectangle::ToString()
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Rectangle::Area()
+
+2023-10-17 21:07:59,709 INFO [default] End: double Rectangle::Area()
+
+2023-10-17 21:07:59,709 INFO [default] Returning:: 50
+
+2023-10-17 21:07:59,709 INFO [default] Start: double Shape::Volume()
+
+2023-10-17 21:07:59,709 INFO [default] End: double Shape::Volume()
+
+2023-10-17 21:07:59,709 INFO [default] Returning: 0
+
+2023-10-17 21:07:59,709 INFO [default] End: virtual std::string Rectangle::ToString()
+
+2023-10-17 21:07:59,709 INFO [default] Returning:: Rectangle:
+Length: 5
+Width: 10
+Area: 50
+Volume: 0
+
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual std::string Square::ToString()
+
+2023-10-17 21:07:59,710 INFO [default] Start: double Square::Area()
+
+2023-10-17 21:07:59,710 INFO [default] End: double Square::Area()
+
+2023-10-17 21:07:59,710 INFO [default] Returning: 25
+
+2023-10-17 21:07:59,710 INFO [default] Start: double Shape::Volume()
+
+2023-10-17 21:07:59,710 INFO [default] End: double Shape::Volume()
+
+2023-10-17 21:07:59,710 INFO [default] Returning: 0
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual std::string Square::ToString()
+
+2023-10-17 21:07:59,710 INFO [default] Returning: Square:
+Length: 5
+Area: 25
+Volume: 0
+
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Cube::~Cube()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Cube::~Cube()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Square::~Square()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Square::~Square()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Line::~Line()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Line::~Line()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Shape::~Shape()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Shape::~Shape()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Rectangular_Prism::~Rectangular_Prism()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Rectangular_Prism::~Rectangular_Prism()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Rectangle::~Rectangle()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Rectangle::~Rectangle()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Line::~Line()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Line::~Line()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Shape::~Shape()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Shape::~Shape()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Shape::~Shape()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Shape::~Shape()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Line::~Line()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Line::~Line()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Shape::~Shape()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Shape::~Shape()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Rectangle::~Rectangle()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Rectangle::~Rectangle()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Line::~Line()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Line::~Line()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Shape::~Shape()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Shape::~Shape()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Square::~Square()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Square::~Square()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Line::~Line()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Line::~Line()
+
+2023-10-17 21:07:59,710 INFO [default] Start: virtual Shape::~Shape()
+
+2023-10-17 21:07:59,710 INFO [default] End: virtual Shape::~Shape()
+

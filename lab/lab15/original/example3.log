@@ -1,0 +1,288 @@
+2023-11-13 15:46:03,387 INFO [default] Start: Shape::Shape()
+
+2023-11-13 15:46:03,387 INFO [default] End: Shape::Shape()
+
+2023-11-13 15:46:03,387 INFO [default] Start: Shape::Shape()
+
+2023-11-13 15:46:03,387 INFO [default] End: Shape::Shape()
+
+2023-11-13 15:46:03,387 INFO [default] Start: Line::Line(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: Line::Line(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: Shape::Shape()
+
+2023-11-13 15:46:03,387 INFO [default] End: Shape::Shape()
+
+2023-11-13 15:46:03,387 INFO [default] Start: Line::Line(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: Line::Line(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: Square::Square(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: Square::Square(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: Shape::Shape()
+
+2023-11-13 15:46:03,387 INFO [default] End: Shape::Shape()
+
+2023-11-13 15:46:03,387 INFO [default] Start: Line::Line(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: Line::Line(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: Square::Square(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: Square::Square(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: Cube::Cube(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: Cube::Cube(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: Shape::Shape()
+
+2023-11-13 15:46:03,387 INFO [default] End: Shape::Shape()
+
+2023-11-13 15:46:03,387 INFO [default] Start: Line::Line(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: Line::Line(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: Rectangle::Rectangle(double, double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Rectangle::SetWidth(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Rectangle::SetWidth(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: Rectangle::Rectangle(double, double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: Shape::Shape()
+
+2023-11-13 15:46:03,387 INFO [default] End: Shape::Shape()
+
+2023-11-13 15:46:03,387 INFO [default] Start: Line::Line(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: Line::Line(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: Rectangle::Rectangle(double, double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Rectangle::SetWidth(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Rectangle::SetWidth(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: Rectangle::Rectangle(double, double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: Rectangular_Prism::Rectangular_Prism(double, double, double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Line::SetLength(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Rectangle::SetWidth(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Rectangle::SetWidth(double)
+
+2023-11-13 15:46:03,387 INFO [default] Start: void Rectangular_Prism::SetDepth(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: void Rectangular_Prism::SetDepth(double)
+
+2023-11-13 15:46:03,387 INFO [default] End: Rectangular_Prism::Rectangular_Prism(double, double, double)
+
+2023-11-13 15:46:03,388 INFO [default] Start: std::string Shape::ToString()
+
+2023-11-13 15:46:03,388 INFO [default] Start: double Shape::Area()
+
+2023-11-13 15:46:03,388 INFO [default] End: double Shape::Area()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: 0
+
+2023-11-13 15:46:03,388 INFO [default] Start: double Shape::Volume()
+
+2023-11-13 15:46:03,388 INFO [default] End: double Shape::Volume()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: 0
+
+2023-11-13 15:46:03,388 INFO [default] End: std::string Shape::ToString()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: Shape:
+Area: 0
+Volume: 0
+
+
+2023-11-13 15:46:03,388 INFO [default] Start: std::string Shape::ToString()
+
+2023-11-13 15:46:03,388 INFO [default] Start: double Shape::Area()
+
+2023-11-13 15:46:03,388 INFO [default] End: double Shape::Area()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: 0
+
+2023-11-13 15:46:03,388 INFO [default] Start: double Shape::Volume()
+
+2023-11-13 15:46:03,388 INFO [default] End: double Shape::Volume()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: 0
+
+2023-11-13 15:46:03,388 INFO [default] End: std::string Shape::ToString()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: Shape:
+Area: 0
+Volume: 0
+
+
+2023-11-13 15:46:03,388 INFO [default] Start: std::string Shape::ToString()
+
+2023-11-13 15:46:03,388 INFO [default] Start: double Shape::Area()
+
+2023-11-13 15:46:03,388 INFO [default] End: double Shape::Area()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: 0
+
+2023-11-13 15:46:03,388 INFO [default] Start: double Shape::Volume()
+
+2023-11-13 15:46:03,388 INFO [default] End: double Shape::Volume()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: 0
+
+2023-11-13 15:46:03,388 INFO [default] End: std::string Shape::ToString()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: Shape:
+Area: 0
+Volume: 0
+
+
+2023-11-13 15:46:03,388 INFO [default] Start: std::string Shape::ToString()
+
+2023-11-13 15:46:03,388 INFO [default] Start: double Shape::Area()
+
+2023-11-13 15:46:03,388 INFO [default] End: double Shape::Area()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: 0
+
+2023-11-13 15:46:03,388 INFO [default] Start: double Shape::Volume()
+
+2023-11-13 15:46:03,388 INFO [default] End: double Shape::Volume()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: 0
+
+2023-11-13 15:46:03,388 INFO [default] End: std::string Shape::ToString()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: Shape:
+Area: 0
+Volume: 0
+
+
+2023-11-13 15:46:03,388 INFO [default] Start: std::string Shape::ToString()
+
+2023-11-13 15:46:03,388 INFO [default] Start: double Shape::Area()
+
+2023-11-13 15:46:03,388 INFO [default] End: double Shape::Area()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: 0
+
+2023-11-13 15:46:03,388 INFO [default] Start: double Shape::Volume()
+
+2023-11-13 15:46:03,388 INFO [default] End: double Shape::Volume()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: 0
+
+2023-11-13 15:46:03,388 INFO [default] End: std::string Shape::ToString()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: Shape:
+Area: 0
+Volume: 0
+
+
+2023-11-13 15:46:03,388 INFO [default] Start: std::string Shape::ToString()
+
+2023-11-13 15:46:03,388 INFO [default] Start: double Shape::Area()
+
+2023-11-13 15:46:03,388 INFO [default] End: double Shape::Area()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: 0
+
+2023-11-13 15:46:03,388 INFO [default] Start: double Shape::Volume()
+
+2023-11-13 15:46:03,388 INFO [default] End: double Shape::Volume()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: 0
+
+2023-11-13 15:46:03,388 INFO [default] End: std::string Shape::ToString()
+
+2023-11-13 15:46:03,388 INFO [default] Returning: Shape:
+Area: 0
+Volume: 0
+
+
+2023-11-13 15:46:03,388 INFO [default] Start: Shape::~Shape()
+
+2023-11-13 15:46:03,388 INFO [default] End: Shape::~Shape()
+
+2023-11-13 15:46:03,388 INFO [default] 
+
+2023-11-13 15:46:03,388 INFO [default] Start: Shape::~Shape()
+
+2023-11-13 15:46:03,388 INFO [default] End: Shape::~Shape()
+
+2023-11-13 15:46:03,388 INFO [default] 
+
+2023-11-13 15:46:03,388 INFO [default] Start: Shape::~Shape()
+
+2023-11-13 15:46:03,388 INFO [default] End: Shape::~Shape()
+
+2023-11-13 15:46:03,388 INFO [default] 
+
+2023-11-13 15:46:03,388 INFO [default] Start: Shape::~Shape()
+
+2023-11-13 15:46:03,388 INFO [default] End: Shape::~Shape()
+
+2023-11-13 15:46:03,388 INFO [default] 
+
+2023-11-13 15:46:03,388 INFO [default] Start: Shape::~Shape()
+
+2023-11-13 15:46:03,388 INFO [default] End: Shape::~Shape()
+
+2023-11-13 15:46:03,388 INFO [default] 
+
+2023-11-13 15:46:03,388 INFO [default] Start: Shape::~Shape()
+
+2023-11-13 15:46:03,388 INFO [default] End: Shape::~Shape()
+

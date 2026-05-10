@@ -1,0 +1,36 @@
+2023-10-02 18:53:20,453 INFO [default] Start Computer::Computer()
+
+2023-10-02 18:53:20,453 INFO [default] End Computer::Computer()
+
+2023-10-02 18:53:20,453 INFO [default] Start std::string Computer::ToString()
+
+2023-10-02 18:53:20,453 INFO [default] End std::string Computer::ToString()
+
+2023-10-02 18:53:20,453 INFO [default] Start Computer::Computer(int, double, int, int, std::string)
+
+2023-10-02 18:53:20,453 INFO [default] End Computer::Computer(int, double, int, int, std::string)
+
+2023-10-02 18:53:20,453 INFO [default] Start std::string Computer::ToString()
+
+2023-10-02 18:53:20,453 INFO [default] End std::string Computer::ToString()
+
+2023-10-02 18:53:20,453 INFO [default] Start Computer::Computer(const Computer&)
+
+2023-10-02 18:53:20,453 INFO [default] End Computer::Computer(const Computer&)
+
+2023-10-02 18:53:20,453 INFO [default] Start std::string Computer::ToString()
+
+2023-10-02 18:53:20,453 INFO [default] End std::string Computer::ToString()
+
+2023-10-02 18:53:20,453 INFO [default] Start Computer::~Computer()
+
+2023-10-02 18:53:20,453 INFO [default] End Computer::~Computer()
+
+2023-10-02 18:53:20,453 INFO [default] Start Computer::~Computer()
+
+2023-10-02 18:53:20,453 INFO [default] End Computer::~Computer()
+
+2023-10-02 18:53:20,453 INFO [default] Start Computer::~Computer()
+
+2023-10-02 18:53:20,453 INFO [default] End Computer::~Computer()
+

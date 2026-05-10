@@ -1,0 +1,10 @@
+2023-08-28 18:49:44,411 INFO [default] I'm at line 19
+
+2023-08-28 18:49:44,411 INFO [default] I'm in function main
+
+2023-08-28 18:49:44,411 INFO [default] I'm in function int main()
+
+2023-08-28 18:49:44,411 INFO [default] I'm was compiled on Aug 28 2023 at 18:48:32
+
+2023-08-28 18:49:44,411 INFO [default] This code is in the file main1.cpp
+

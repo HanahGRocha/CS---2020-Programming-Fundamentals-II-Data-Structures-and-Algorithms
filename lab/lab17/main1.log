@@ -1,0 +1,20 @@
+2023-10-25 18:37:29,109 INFO [default] Start: Queue<T>::Queue(unsigned int) [with T = int]
+
+2023-10-25 18:37:29,109 INFO [default] End Queue<T>::Queue(unsigned int) [with T = int]
+
+2023-10-25 18:37:29,109 INFO [default] Start: T Queue<T>::peekFront() [with T = int]
+
+2023-10-25 18:37:29,109 INFO [default] Start: bool Queue<T>::empty() [with T = int]
+
+2023-10-25 18:37:29,109 INFO [default] End bool Queue<T>::empty() [with T = int]
+
+2023-10-25 18:37:29,109 INFO [default] Returning: 1
+
+2023-10-25 18:37:29,109 INFO [default] End T Queue<T>::peekFront() [with T = int]
+
+2023-10-25 18:37:29,109 INFO [default] Returning: 
+
+2023-10-25 18:37:29,109 INFO [default] Start Queue<T>::~Queue() [with T = int]
+
+2023-10-25 18:37:29,109 INFO [default] End Queue<T>::~Queue() [with T = int]
+

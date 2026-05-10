@@ -1,0 +1,132 @@
+2023-10-04 18:40:20,899 INFO [default] Start static int Computer::GetCount()
+
+2023-10-04 18:40:20,899 INFO [default] End static int Computer::GetCount()
+
+2023-10-04 18:40:20,899 INFO [default] Returning: 0
+
+2023-10-04 18:40:20,899 INFO [default] Start Computer::Computer(int, double, int, int, std::string)
+
+2023-10-04 18:40:20,899 INFO [default] Incrementing the count.
+
+2023-10-04 18:40:20,899 INFO [default] End Computer::Computer(int, double, int, int, std::string)
+
+2023-10-04 18:40:20,899 INFO [default] Start static int Computer::GetCount()
+
+2023-10-04 18:40:20,899 INFO [default] End static int Computer::GetCount()
+
+2023-10-04 18:40:20,899 INFO [default] Returning: 1
+
+2023-10-04 18:40:20,899 INFO [default] Start Computer::Computer(int, double, int, int, std::string)
+
+2023-10-04 18:40:20,899 INFO [default] Incrementing the count.
+
+2023-10-04 18:40:20,899 INFO [default] End Computer::Computer(int, double, int, int, std::string)
+
+2023-10-04 18:40:20,899 INFO [default] Start static int Computer::GetCount()
+
+2023-10-04 18:40:20,899 INFO [default] End static int Computer::GetCount()
+
+2023-10-04 18:40:20,899 INFO [default] Returning: 2
+
+2023-10-04 18:40:20,899 INFO [default] Start Computer::Computer(int, double, int, int, std::string)
+
+2023-10-04 18:40:20,899 INFO [default] Incrementing the count.
+
+2023-10-04 18:40:20,899 INFO [default] End Computer::Computer(int, double, int, int, std::string)
+
+2023-10-04 18:40:20,899 INFO [default] Start static int Computer::GetCount()
+
+2023-10-04 18:40:20,899 INFO [default] End static int Computer::GetCount()
+
+2023-10-04 18:40:20,899 INFO [default] Returning: 3
+
+2023-10-04 18:40:20,899 INFO [default] Start std::string Computer::ToString()
+
+2023-10-04 18:40:20,899 INFO [default] End std::string Computer::ToString()
+
+2023-10-04 18:40:20,899 INFO [default] Start std::string Computer::ToString()
+
+2023-10-04 18:40:20,900 INFO [default] End std::string Computer::ToString()
+
+2023-10-04 18:40:20,900 INFO [default] Start std::string Computer::ToString()
+
+2023-10-04 18:40:20,900 INFO [default] End std::string Computer::ToString()
+
+2023-10-04 18:40:20,900 INFO [default] Start bool Greater(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] End bool Greater(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] Returning: 0
+
+2023-10-04 18:40:20,900 INFO [default] Start bool Less(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] End bool Less(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] Returning: 0
+
+2023-10-04 18:40:20,900 INFO [default] Start bool Equal(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] End bool Equal(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] Returning: 0
+
+2023-10-04 18:40:20,900 INFO [default] Start bool Greater(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] End bool Greater(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] Returning: 0
+
+2023-10-04 18:40:20,900 INFO [default] Start bool Less(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] End bool Less(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] Returning: 1
+
+2023-10-04 18:40:20,900 INFO [default] Start bool Equal(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] End bool Equal(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] Returning: 0
+
+2023-10-04 18:40:20,900 INFO [default] Start bool Greater(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] End bool Greater(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] Returning: 1
+
+2023-10-04 18:40:20,900 INFO [default] Start bool Less(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] End bool Less(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] Returning: 0
+
+2023-10-04 18:40:20,900 INFO [default] Start bool Equal(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] End bool Equal(const Computer&, const Computer&)
+
+2023-10-04 18:40:20,900 INFO [default] Returning: 0
+
+2023-10-04 18:40:20,900 INFO [default] Start Computer::~Computer()
+
+2023-10-04 18:40:20,900 INFO [default] Decrementing the count.
+
+2023-10-04 18:40:20,900 INFO [default] End Computer::~Computer()
+
+2023-10-04 18:40:20,900 INFO [default] Start Computer::~Computer()
+
+2023-10-04 18:40:20,900 INFO [default] Decrementing the count.
+
+2023-10-04 18:40:20,900 INFO [default] End Computer::~Computer()
+
+2023-10-04 18:40:20,900 INFO [default] Start Computer::~Computer()
+
+2023-10-04 18:40:20,900 INFO [default] Decrementing the count.
+
+2023-10-04 18:40:20,900 INFO [default] End Computer::~Computer()
+
+2023-10-04 18:40:20,900 INFO [default] Start static int Computer::GetCount()
+
+2023-10-04 18:40:20,900 INFO [default] End static int Computer::GetCount()
+
+2023-10-04 18:40:20,900 INFO [default] Returning: 0
+

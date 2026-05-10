@@ -1,0 +1,8 @@
+'make clean' --- removes the compiled versions of functions so you can build a fresh version  ( if you are expering problems try this)
+
+'make'  --- compiles main.cpp into a file runme
+
+
+
+
+ 

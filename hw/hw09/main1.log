@@ -1,0 +1,209 @@
+2023-11-13 17:52:25,655 INFO [default] Start: Stack<T>::Stack(int) [with T = int]
+
+2023-11-13 17:52:25,655 INFO [default] End: Stack<T>::Stack(int) [with T = int]
+
+2023-11-13 17:52:26,669 INFO [default] Start: int Stack<T>::getCapacity() [with T = int]
+
+2023-11-13 17:52:26,670 INFO [default] Returning: 4
+
+2023-11-13 17:52:26,670 INFO [default] End: int Stack<T>::getCapacity() [with T = int]
+
+2023-11-13 17:52:27,493 INFO [default] Start: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:27,493 INFO [default] Returning: 1
+
+2023-11-13 17:52:27,493 INFO [default] End: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Start: bool Stack<T>::push(T&) [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Start: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] End: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Returning: false 
+
+2023-11-13 17:52:31,782 INFO [default] End: bool Stack<T>::push(T&) [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Start: bool Stack<T>::push(T&) [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Start: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] End: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Returning: false 
+
+2023-11-13 17:52:31,782 INFO [default] End: bool Stack<T>::push(T&) [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Start: bool Stack<T>::push(T&) [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Start: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] End: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Returning: false 
+
+2023-11-13 17:52:31,782 INFO [default] End: bool Stack<T>::push(T&) [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Start: bool Stack<T>::push(T&) [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Start: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] End: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Returning: false 
+
+2023-11-13 17:52:31,782 INFO [default] End: bool Stack<T>::push(T&) [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Start: std::string Stack<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-13 17:52:31,782 INFO [default] Start: int Stack<T>::getCapacity() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Returning: 4
+
+2023-11-13 17:52:31,782 INFO [default] End: int Stack<T>::getCapacity() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Start: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Returning: 5
+
+2023-11-13 17:52:31,782 INFO [default] End: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Start: bool Stack<T>::empty() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] End: bool Stack<T>::empty() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Returning: false 
+
+2023-11-13 17:52:31,782 INFO [default] Start: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] End: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Returning: true 
+
+2023-11-13 17:52:31,782 INFO [default] Start: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] Returning: 5
+
+2023-11-13 17:52:31,782 INFO [default] End: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:31,782 INFO [default] End: std::string Stack<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-13 17:52:31,782 INFO [default] Returning: ToString():
+TopIndex: 4
+capacity(): 4
+size(): 4
+empty(): 0
+full(): 1
+Memory Usage: 16
+data[0]:  address: 0x56171d627100 value: 22
+data[1]:  address: 0x56171d627104 value: 33
+data[2]:  address: 0x56171d627108 value: 44
+data[3]:  address: 0x56171d62710c value: 55
+
+
+2023-11-13 17:52:32,773 INFO [default] Start: int Stack<T>::getCapacity() [with T = int]
+
+2023-11-13 17:52:32,773 INFO [default] Returning: 4
+
+2023-11-13 17:52:32,773 INFO [default] End: int Stack<T>::getCapacity() [with T = int]
+
+2023-11-13 17:52:33,677 INFO [default] Start: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:33,678 INFO [default] Returning: 5
+
+2023-11-13 17:52:33,678 INFO [default] End: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:38,869 INFO [default] Start: bool Stack<T>::push(T&) [with T = int]
+
+2023-11-13 17:52:38,869 INFO [default] Start: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:38,869 INFO [default] End: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:38,869 INFO [default] Returning: true 
+
+2023-11-13 17:52:38,869 INFO [default] Start: void Stack<T>::resize() [with T = int]
+
+2023-11-13 17:52:38,869 INFO [default] End: void Stack<T>::resize() [with T = int]
+
+2023-11-13 17:52:38,869 INFO [default] End: bool Stack<T>::push(T&) [with T = int]
+
+2023-11-13 17:52:40,934 INFO [default] Start: int Stack<T>::getCapacity() [with T = int]
+
+2023-11-13 17:52:40,934 INFO [default] Returning: 8
+
+2023-11-13 17:52:40,934 INFO [default] End: int Stack<T>::getCapacity() [with T = int]
+
+2023-11-13 17:52:42,645 INFO [default] Start: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:42,645 INFO [default] Returning: 6
+
+2023-11-13 17:52:42,645 INFO [default] End: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:45,109 INFO [default] Start: std::string Stack<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-13 17:52:45,109 INFO [default] Start: int Stack<T>::getCapacity() [with T = int]
+
+2023-11-13 17:52:45,109 INFO [default] Returning: 8
+
+2023-11-13 17:52:45,109 INFO [default] End: int Stack<T>::getCapacity() [with T = int]
+
+2023-11-13 17:52:45,109 INFO [default] Start: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:45,109 INFO [default] Returning: 6
+
+2023-11-13 17:52:45,109 INFO [default] End: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:45,109 INFO [default] Start: bool Stack<T>::empty() [with T = int]
+
+2023-11-13 17:52:45,109 INFO [default] End: bool Stack<T>::empty() [with T = int]
+
+2023-11-13 17:52:45,109 INFO [default] Returning: false 
+
+2023-11-13 17:52:45,110 INFO [default] Start: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:45,110 INFO [default] End: bool Stack<T>::full() [with T = int]
+
+2023-11-13 17:52:45,110 INFO [default] Returning: false 
+
+2023-11-13 17:52:45,110 INFO [default] Start: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:45,110 INFO [default] Returning: 6
+
+2023-11-13 17:52:45,110 INFO [default] End: int Stack<T>::getSize() [with T = int]
+
+2023-11-13 17:52:45,110 INFO [default] End: std::string Stack<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-13 17:52:45,110 INFO [default] Returning: ToString():
+TopIndex: 5
+capacity(): 8
+size(): 5
+empty(): 0
+full(): 0
+Memory Usage: 20
+data[0]:  address: 0x56171d626e70 value: 22
+data[1]:  address: 0x56171d626e74 value: 33
+data[2]:  address: 0x56171d626e78 value: 44
+data[3]:  address: 0x56171d626e7c value: 55
+data[4]:  address: 0x56171d626e80 value: 66
+
+
+2023-11-13 17:52:46,358 INFO [default] Start: bool Stack<T>::empty() [with T = int]
+
+2023-11-13 17:52:46,358 INFO [default] End: bool Stack<T>::empty() [with T = int]
+
+2023-11-13 17:52:46,358 INFO [default] Returning: false 
+
+2023-11-13 17:52:46,358 INFO [default] Start: T Stack<T>::top() [with T = int]
+
+2023-11-13 17:52:46,358 INFO [default] Start: bool Stack<T>::empty() [with T = int]
+
+2023-11-13 17:52:46,358 INFO [default] End: bool Stack<T>::empty() [with T = int]
+
+2023-11-13 17:52:46,358 INFO [default] Returning: false 
+
+2023-11-13 17:52:46,358 INFO [default] End: T Stack<T>::top() [with T = int]
+
+2023-11-13 17:52:47,717 INFO [default] Start: Stack<T>::~Stack() [with T = int]
+
+2023-11-13 17:52:47,717 INFO [default] End: Stack<T>::~Stack() [with T = int]
+

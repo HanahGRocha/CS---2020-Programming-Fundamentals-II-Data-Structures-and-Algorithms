@@ -1,0 +1,332 @@
+2023-12-04 18:42:11,136 INFO [default] Start HashTable::HashTable()
+
+2023-12-04 18:42:11,136 INFO [default] End HashTable::HashTable()
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::insert(int)
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,980 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,980 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::insert(int)
+
+2023-12-04 18:42:13,980 INFO [default] Returning: true
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::insert(int)
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,980 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,980 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,980 INFO [default] Start: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,980 INFO [default] End: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::insert(int)
+
+2023-12-04 18:42:13,980 INFO [default] Returning: true
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::insert(int)
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,980 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,980 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,980 INFO [default] Start: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,980 INFO [default] End: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::insert(int)
+
+2023-12-04 18:42:13,980 INFO [default] Returning: true
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::insert(int)
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,980 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,980 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,980 INFO [default] Start: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,980 INFO [default] End: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::insert(int)
+
+2023-12-04 18:42:13,980 INFO [default] Returning: true
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,980 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,980 INFO [default] Start bool HashTable::insert(int)
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::insert(int)
+
+2023-12-04 18:42:13,981 INFO [default] Returning: true
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::insert(int)
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] Start: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,981 INFO [default] End: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::insert(int)
+
+2023-12-04 18:42:13,981 INFO [default] Returning: true
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::insert(int)
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] Start: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,981 INFO [default] End: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::insert(int)
+
+2023-12-04 18:42:13,981 INFO [default] Returning: true
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::remove(int)
+
+2023-12-04 18:42:13,981 INFO [default] Returning: true
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::remove(int)
+
+2023-12-04 18:42:13,981 INFO [default] Returning: true
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] Start: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,981 INFO [default] End: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::remove(int)
+
+2023-12-04 18:42:13,981 INFO [default] Returning: true
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::insert(int)
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::full()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::insert(int)
+
+2023-12-04 18:42:13,981 INFO [default] Returning: true
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] End bool HashTable::empty()
+
+2023-12-04 18:42:13,981 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,981 INFO [default] Start bool HashTable::empty()
+
+2023-12-04 18:42:13,982 INFO [default] End bool HashTable::empty()
+
+2023-12-04 18:42:13,982 INFO [default] Returning: 0
+
+2023-12-04 18:42:13,982 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,982 INFO [default] Start: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,982 INFO [default] End bool HashTable::remove(int)
+
+2023-12-04 18:42:13,982 INFO [default] Returning: false
+
+2023-12-04 18:42:13,982 INFO [default] Start: std::string HashTable::ToString()
+
+2023-12-04 18:42:13,982 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,982 INFO [default] Start: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,982 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,982 INFO [default] Start: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,982 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,982 INFO [default] Start: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,982 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,982 INFO [default] Start: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,982 INFO [default] Start: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: int HashTable::hash1(int)
+
+2023-12-04 18:42:13,982 INFO [default] Start: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: int HashTable::hash2(int)
+
+2023-12-04 18:42:13,982 INFO [default] End: std::string HashTable::ToString()
+

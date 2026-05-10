@@ -1,0 +1,32 @@
+2023-10-30 18:19:27,867 INFO [default] Start SLinkedList<T>::SLinkedList() [with T = int]
+
+2023-10-30 18:19:27,867 INFO [default] End SLinkedList<T>::SLinkedList() [with T = int]
+
+2023-10-30 18:19:31,235 INFO [default] Start bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:19:31,235 INFO [default] Parameter:  1
+
+2023-10-30 18:19:31,235 INFO [default] End bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:19:31,235 INFO [default] Returning: true
+
+2023-10-30 18:19:33,139 INFO [default] Start bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:19:33,139 INFO [default] Parameter:  2
+
+2023-10-30 18:19:33,139 INFO [default] End bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:19:33,139 INFO [default] Returning: true
+
+2023-10-30 18:19:35,011 INFO [default] Start bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:19:35,011 INFO [default] Parameter:  3
+
+2023-10-30 18:19:35,011 INFO [default] End bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:19:35,011 INFO [default] Returning: true
+
+2023-10-30 18:19:37,363 INFO [default] Start std::string SLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-30 18:19:37,363 INFO [default] End std::string SLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+

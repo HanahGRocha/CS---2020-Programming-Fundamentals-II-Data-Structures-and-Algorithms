@@ -1,0 +1,186 @@
+2023-10-11 18:55:43,508 INFO [default] testing the Square class 
+
+2023-10-11 18:55:43,508 INFO [default] Start: Square::Square()
+
+2023-10-11 18:55:43,508 INFO [default] End: Square::Square()
+
+2023-10-11 18:55:43,508 INFO [default] Start: std::string Square::ToString()
+
+2023-10-11 18:55:43,508 INFO [default] Start: double Square::Area()
+
+2023-10-11 18:55:43,508 INFO [default] End: double Square::Area()
+
+2023-10-11 18:55:43,508 INFO [default] End: std::string Square::ToString()
+
+2023-10-11 18:55:43,508 INFO [default] Start: void Square::SetLength(double)
+
+2023-10-11 18:55:43,508 INFO [default] End: void Square::SetLength(double)
+
+2023-10-11 18:55:43,508 INFO [default] Start: std::string Square::ToString()
+
+2023-10-11 18:55:43,508 INFO [default] Start: double Square::Area()
+
+2023-10-11 18:55:43,508 INFO [default] End: double Square::Area()
+
+2023-10-11 18:55:43,508 INFO [default] End: std::string Square::ToString()
+
+2023-10-11 18:55:43,508 INFO [default] Start: void Square::SetLength(double)
+
+2023-10-11 18:55:43,508 INFO [default] End: void Square::SetLength(double)
+
+2023-10-11 18:55:43,508 INFO [default] Start: std::string Square::ToString()
+
+2023-10-11 18:55:43,508 INFO [default] Start: double Square::Area()
+
+2023-10-11 18:55:43,508 INFO [default] End: double Square::Area()
+
+2023-10-11 18:55:43,508 INFO [default] End: std::string Square::ToString()
+
+2023-10-11 18:55:43,508 INFO [default] Start: Square::Square(double)
+
+2023-10-11 18:55:43,508 INFO [default] Start: void Square::SetLength(double)
+
+2023-10-11 18:55:43,508 INFO [default] End: void Square::SetLength(double)
+
+2023-10-11 18:55:43,508 INFO [default] End: Square::Square(double)
+
+2023-10-11 18:55:43,508 INFO [default] Start: std::string Square::ToString()
+
+2023-10-11 18:55:43,508 INFO [default] Start: double Square::Area()
+
+2023-10-11 18:55:43,508 INFO [default] End: double Square::Area()
+
+2023-10-11 18:55:43,508 INFO [default] End: std::string Square::ToString()
+
+2023-10-11 18:55:43,508 INFO [default] Start: Square::~Square()
+
+2023-10-11 18:55:43,508 INFO [default] End: Square::~Square()
+
+2023-10-11 18:55:43,508 INFO [default] Start: Square::~Square()
+
+2023-10-11 18:55:43,508 INFO [default] End: Square::~Square()
+
+2023-10-11 18:55:43,508 INFO [default] finished testing the Square class 
+
+
+
+
+2023-10-11 18:55:43,508 INFO [default] testing the Triangle class 
+
+2023-10-11 18:55:43,508 INFO [default] Start: Square::Square()
+
+2023-10-11 18:55:43,508 INFO [default] End: Square::Square()
+
+2023-10-11 18:55:43,508 INFO [default] Start: Triangle::Triangle()
+
+2023-10-11 18:55:43,508 INFO [default] Start: void Triangle::SetHeight(double)
+
+2023-10-11 18:55:43,508 INFO [default] End: void Triangle::SetHeight(double)
+
+2023-10-11 18:55:43,508 INFO [default] End: Triangle::Triangle()
+
+2023-10-11 18:55:43,508 INFO [default] Start: std::string Triangle::ToString()
+
+2023-10-11 18:55:43,508 INFO [default] Start: double Triangle::Area()
+
+2023-10-11 18:55:43,508 INFO [default] End: double Triangle::Area()
+
+2023-10-11 18:55:43,508 INFO [default] End: std::string Triangle::ToString()
+
+2023-10-11 18:55:43,508 INFO [default] Start: void Square::SetLength(double)
+
+2023-10-11 18:55:43,508 INFO [default] End: void Square::SetLength(double)
+
+2023-10-11 18:55:43,508 INFO [default] Start: std::string Triangle::ToString()
+
+2023-10-11 18:55:43,509 INFO [default] Start: double Triangle::Area()
+
+2023-10-11 18:55:43,509 INFO [default] End: double Triangle::Area()
+
+2023-10-11 18:55:43,509 INFO [default] End: std::string Triangle::ToString()
+
+2023-10-11 18:55:43,509 INFO [default] Start: void Square::SetLength(double)
+
+2023-10-11 18:55:43,509 INFO [default] End: void Square::SetLength(double)
+
+2023-10-11 18:55:43,509 INFO [default] Start: std::string Triangle::ToString()
+
+2023-10-11 18:55:43,509 INFO [default] Start: double Triangle::Area()
+
+2023-10-11 18:55:43,509 INFO [default] End: double Triangle::Area()
+
+2023-10-11 18:55:43,509 INFO [default] End: std::string Triangle::ToString()
+
+2023-10-11 18:55:43,509 INFO [default] Start: void Triangle::SetHeight(double)
+
+2023-10-11 18:55:43,509 INFO [default] End: void Triangle::SetHeight(double)
+
+2023-10-11 18:55:43,509 INFO [default] Start: std::string Triangle::ToString()
+
+2023-10-11 18:55:43,509 INFO [default] Start: double Triangle::Area()
+
+2023-10-11 18:55:43,509 INFO [default] End: double Triangle::Area()
+
+2023-10-11 18:55:43,509 INFO [default] End: std::string Triangle::ToString()
+
+2023-10-11 18:55:43,509 INFO [default] Start: void Triangle::SetHeight(double)
+
+2023-10-11 18:55:43,509 INFO [default] End: void Triangle::SetHeight(double)
+
+2023-10-11 18:55:43,509 INFO [default] Start: std::string Triangle::ToString()
+
+2023-10-11 18:55:43,509 INFO [default] Start: double Triangle::Area()
+
+2023-10-11 18:55:43,509 INFO [default] End: double Triangle::Area()
+
+2023-10-11 18:55:43,509 INFO [default] End: std::string Triangle::ToString()
+
+2023-10-11 18:55:43,509 INFO [default] Start: Square::Square(double)
+
+2023-10-11 18:55:43,509 INFO [default] Start: void Square::SetLength(double)
+
+2023-10-11 18:55:43,509 INFO [default] End: void Square::SetLength(double)
+
+2023-10-11 18:55:43,509 INFO [default] End: Square::Square(double)
+
+2023-10-11 18:55:43,509 INFO [default] Start: Triangle::Triangle(double, double)
+
+2023-10-11 18:55:43,509 INFO [default] Start: void Square::SetLength(double)
+
+2023-10-11 18:55:43,509 INFO [default] End: void Square::SetLength(double)
+
+2023-10-11 18:55:43,509 INFO [default] Start: void Triangle::SetHeight(double)
+
+2023-10-11 18:55:43,509 INFO [default] End: void Triangle::SetHeight(double)
+
+2023-10-11 18:55:43,509 INFO [default] End: Triangle::Triangle(double, double)
+
+2023-10-11 18:55:43,509 INFO [default] Start: std::string Triangle::ToString()
+
+2023-10-11 18:55:43,509 INFO [default] Start: double Triangle::Area()
+
+2023-10-11 18:55:43,509 INFO [default] End: double Triangle::Area()
+
+2023-10-11 18:55:43,509 INFO [default] End: std::string Triangle::ToString()
+
+2023-10-11 18:55:43,509 INFO [default] Start: Triangle::~Triangle()
+
+2023-10-11 18:55:43,509 INFO [default] End: Triangle::~Triangle()
+
+2023-10-11 18:55:43,509 INFO [default] Start: Square::~Square()
+
+2023-10-11 18:55:43,509 INFO [default] End: Square::~Square()
+
+2023-10-11 18:55:43,509 INFO [default] Start: Triangle::~Triangle()
+
+2023-10-11 18:55:43,509 INFO [default] End: Triangle::~Triangle()
+
+2023-10-11 18:55:43,509 INFO [default] Start: Square::~Square()
+
+2023-10-11 18:55:43,509 INFO [default] End: Square::~Square()
+
+2023-10-11 18:55:43,509 INFO [default] finished testing the Triangle class 
+
+
+
+

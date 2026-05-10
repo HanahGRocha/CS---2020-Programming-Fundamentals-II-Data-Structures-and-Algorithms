@@ -1,0 +1,235 @@
+2023-10-25 18:37:42,591 INFO [default] Start Queue<T>::Queue(unsigned int) [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] End Queue<T>::Queue(unsigned int) [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] Start std::string Queue<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:37:42,591 INFO [default] Start bool Queue<T>::empty() [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] End bool Queue<T>::empty() [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] Returning: 1
+
+2023-10-25 18:37:42,591 INFO [default] Start bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] End bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] Returning: 0
+
+2023-10-25 18:37:42,591 INFO [default] End std::string Queue<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:37:42,591 INFO [default] Returning: 
+front_index:0
+back_index: 0
+capacity:4
+empty(): true
+full(): false
+memory usage 40
+
+
+2023-10-25 18:37:42,591 INFO [default] Start bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] Parameter: 5
+
+2023-10-25 18:37:42,591 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:37:42,591 INFO [default] Start bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] End bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] Returning: 0
+
+2023-10-25 18:37:42,591 INFO [default] storing the value into index 0
+
+2023-10-25 18:37:42,591 INFO [default] incrementing back_index 
+
+2023-10-25 18:37:42,591 INFO [default] End bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] Returning: true
+
+2023-10-25 18:37:42,591 INFO [default] Start bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] Parameter: 10
+
+2023-10-25 18:37:42,591 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:37:42,591 INFO [default] Start bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] End bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,591 INFO [default] Returning: 0
+
+2023-10-25 18:37:42,591 INFO [default] storing the value into index 1
+
+2023-10-25 18:37:42,591 INFO [default] incrementing back_index 
+
+2023-10-25 18:37:42,591 INFO [default] End bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: true
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Parameter: 15
+
+2023-10-25 18:37:42,592 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: 0
+
+2023-10-25 18:37:42,592 INFO [default] storing the value into index 2
+
+2023-10-25 18:37:42,592 INFO [default] incrementing back_index 
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: true
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Parameter: 20
+
+2023-10-25 18:37:42,592 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: 0
+
+2023-10-25 18:37:42,592 INFO [default] storing the value into index 3
+
+2023-10-25 18:37:42,592 INFO [default] incrementing back_index 
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: true
+
+2023-10-25 18:37:42,592 INFO [default] Start std::string Queue<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::empty() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::empty() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: 0
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: 1
+
+2023-10-25 18:37:42,592 INFO [default] End std::string Queue<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: 
+front_index:0
+back_index: 4
+capacity:4
+empty(): false
+full(): true
+memory usage 40
+data[0]: address: 0x565252e16150 value: 5
+data[1]: address: 0x565252e16154 value: 10
+data[2]: address: 0x565252e16158 value: 15
+data[3]: address: 0x565252e1615c value: 20
+
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Parameter: 25
+
+2023-10-25 18:37:42,592 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: 1
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: false
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Parameter: 30
+
+2023-10-25 18:37:42,592 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: 1
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: false
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Parameter: 35
+
+2023-10-25 18:37:42,592 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: 1
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: false
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Parameter: 40
+
+2023-10-25 18:37:42,592 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: 1
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::enQueue(T) [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: false
+
+2023-10-25 18:37:42,592 INFO [default] Start std::string Queue<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::empty() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::empty() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: 0
+
+2023-10-25 18:37:42,592 INFO [default] Start bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] End bool Queue<T>::full() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: 1
+
+2023-10-25 18:37:42,592 INFO [default] End std::string Queue<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:37:42,592 INFO [default] Returning: 
+front_index:0
+back_index: 4
+capacity:4
+empty(): false
+full(): true
+memory usage 40
+data[0]: address: 0x565252e16150 value: 5
+data[1]: address: 0x565252e16154 value: 10
+data[2]: address: 0x565252e16158 value: 15
+data[3]: address: 0x565252e1615c value: 20
+
+
+2023-10-25 18:37:42,592 INFO [default] Start Queue<T>::~Queue() [with T = int]
+
+2023-10-25 18:37:42,592 INFO [default] End Queue<T>::~Queue() [with T = int]
+

@@ -1,0 +1,72 @@
+2023-10-30 18:45:33,697 INFO [default] Start: SLinkedList<T>::SLinkedList() [with T = int]
+
+2023-10-30 18:45:33,759 INFO [default] End: SLinkedList<T>::SLinkedList() [with T = int]
+
+2023-10-30 18:45:33,785 INFO [default] Start: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,787 INFO [default] Start: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,789 INFO [default] End: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,790 INFO [default] End: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,794 INFO [default] Start: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,795 INFO [default] Start: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,795 INFO [default] End: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,796 INFO [default] End: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,796 INFO [default] Start: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,797 INFO [default] Start: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,797 INFO [default] End: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,797 INFO [default] End: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,798 INFO [default] Start: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,798 INFO [default] Start: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,799 INFO [default] End: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,799 INFO [default] End: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,799 INFO [default] Start: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,800 INFO [default] Start: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,800 INFO [default] End: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,801 INFO [default] End: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,801 INFO [default] Start: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,801 INFO [default] Start: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,802 INFO [default] End: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,802 INFO [default] End: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,803 INFO [default] Start: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,803 INFO [default] Start: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,803 INFO [default] End: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,804 INFO [default] End: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,804 INFO [default] Start: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,805 INFO [default] Start: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,805 INFO [default] End: SLinkedList<T>::SListNode::SListNode(T) [with T = int]
+
+2023-10-30 18:45:33,805 INFO [default] End: bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-10-30 18:45:33,807 INFO [default] Start: std::string SLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-30 18:45:33,817 INFO [default] End: std::string SLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+

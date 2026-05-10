@@ -1,0 +1,214 @@
+2023-11-08 18:43:09,748 INFO [default] Start:DLinkedList<T>::DLinkedList() [with T = int]
+
+2023-11-08 18:43:09,748 INFO [default] setting head to nullptr
+
+2023-11-08 18:43:09,748 INFO [default] setting tail to nullptr
+
+2023-11-08 18:43:09,748 INFO [default] End:DLinkedList<T>::DLinkedList() [with T = int]
+
+2023-11-08 18:43:14,246 INFO [default] Start:bool DLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-08 18:43:14,246 INFO [default] Start:DLinkedList<T>::DListNode::DListNode(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] End:DLinkedList<T>::DListNode::DListNode(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] head is null, in first node, setting head and tail to a new node.
+
+2023-11-08 18:43:14,247 INFO [default] End:bool DLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] Returning:true
+
+2023-11-08 18:43:14,247 INFO [default] Start:bool DLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] creating new node and redirecting pointers.
+
+2023-11-08 18:43:14,247 INFO [default] Start:DLinkedList<T>::DListNode::DListNode(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] End:DLinkedList<T>::DListNode::DListNode(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] setting new node->next to head
+
+2023-11-08 18:43:14,247 INFO [default] setting head->previous to new node
+
+2023-11-08 18:43:14,247 INFO [default] setting head to new node
+
+2023-11-08 18:43:14,247 INFO [default] End:bool DLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] Returning:true
+
+2023-11-08 18:43:14,247 INFO [default] Start:bool DLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] creating new node and redirecting pointers.
+
+2023-11-08 18:43:14,247 INFO [default] Start:DLinkedList<T>::DListNode::DListNode(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] End:DLinkedList<T>::DListNode::DListNode(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] setting new node->next to head
+
+2023-11-08 18:43:14,247 INFO [default] setting head->previous to new node
+
+2023-11-08 18:43:14,247 INFO [default] setting head to new node
+
+2023-11-08 18:43:14,247 INFO [default] End:bool DLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] Returning:true
+
+2023-11-08 18:43:14,247 INFO [default] Start:bool DLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] creating new node and redirecting pointers.
+
+2023-11-08 18:43:14,247 INFO [default] Start:DLinkedList<T>::DListNode::DListNode(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] End:DLinkedList<T>::DListNode::DListNode(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] setting new node->next to head
+
+2023-11-08 18:43:14,247 INFO [default] setting head->previous to new node
+
+2023-11-08 18:43:14,247 INFO [default] setting head to new node
+
+2023-11-08 18:43:14,247 INFO [default] End:bool DLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] Returning:true
+
+2023-11-08 18:43:14,247 INFO [default] Start:bool DLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] creating new node and redirecting pointers.
+
+2023-11-08 18:43:14,247 INFO [default] Start:DLinkedList<T>::DListNode::DListNode(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] End:DLinkedList<T>::DListNode::DListNode(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] setting new node->next to head
+
+2023-11-08 18:43:14,247 INFO [default] setting head->previous to new node
+
+2023-11-08 18:43:14,247 INFO [default] setting head to new node
+
+2023-11-08 18:43:14,247 INFO [default] End:bool DLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-08 18:43:14,247 INFO [default] Returning:true
+
+2023-11-08 18:43:14,247 INFO [default] Start: std::string DLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-08 18:43:14,247 INFO [default] End: std::string DLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-08 18:43:14,247 INFO [default] Returning: DList:
+head:0x55556b920a70
+tail:0x55556b91a890
+node:0x55556b920a70 data:66   prev:0   next:0x55556b920a40
+node:0x55556b920a40 data:55   prev:0x55556b920a70   next:0x55556b9201f0
+node:0x55556b9201f0 data:44   prev:0x55556b920a40   next:0x55556b91fec0
+node:0x55556b91fec0 data:33   prev:0x55556b9201f0   next:0x55556b91a890
+node:0x55556b91a890 data:22   prev:0x55556b91fec0   next:0
+Memory Usage:8 + (5 * 32): 168
+
+
+2023-11-08 18:43:17,840 INFO [default] Start: bool DLinkedList<T>::Delete(T) [with T = int]
+
+2023-11-08 18:43:17,840 INFO [default] Start:DLinkedList<T>::DListNode* DLinkedList<T>::Search(T) [with T = int]
+
+2023-11-08 18:43:17,840 INFO [default] pointer1:0x55556b920a70
+
+2023-11-08 18:43:17,840 INFO [default] incrementing pointer
+
+2023-11-08 18:43:17,840 INFO [default] incrementing pointer
+
+2023-11-08 18:43:17,840 INFO [default] incrementing pointer
+
+2023-11-08 18:43:17,840 INFO [default] incrementing pointer
+
+2023-11-08 18:43:17,840 INFO [default] matching node found
+
+2023-11-08 18:43:17,840 INFO [default] End:DLinkedList<T>::DListNode* DLinkedList<T>::Search(T) [with T = int]
+
+2023-11-08 18:43:17,840 INFO [default] returning a pointer to 22
+
+2023-11-08 18:43:17,840 INFO [default] Start: bool DLinkedList<T>::DeleteAtTail() [with T = int]
+
+2023-11-08 18:43:17,840 INFO [default] Deleting tail node
+
+2023-11-08 18:43:17,840 INFO [default] End:bool DLinkedList<T>::DeleteAtTail() [with T = int]
+
+2023-11-08 18:43:19,632 INFO [default] Start: std::string DLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-08 18:43:19,632 INFO [default] End: std::string DLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-08 18:43:19,632 INFO [default] Returning: DList:
+head:0x55556b920a70
+tail:0x55556b91fec0
+node:0x55556b920a70 data:66   prev:0   next:0x55556b920a40
+node:0x55556b920a40 data:55   prev:0x55556b920a70   next:0x55556b9201f0
+node:0x55556b9201f0 data:44   prev:0x55556b920a40   next:0x55556b91fec0
+node:0x55556b91fec0 data:33   prev:0x55556b9201f0   next:0
+Memory Usage:8 + (4 * 32): 136
+
+
+2023-11-08 18:43:23,664 INFO [default] Start: bool DLinkedList<T>::Delete(T) [with T = int]
+
+2023-11-08 18:43:23,664 INFO [default] Start:DLinkedList<T>::DListNode* DLinkedList<T>::Search(T) [with T = int]
+
+2023-11-08 18:43:23,664 INFO [default] pointer1:0x55556b920a70
+
+2023-11-08 18:43:23,664 INFO [default] matching node found
+
+2023-11-08 18:43:23,664 INFO [default] End:DLinkedList<T>::DListNode* DLinkedList<T>::Search(T) [with T = int]
+
+2023-11-08 18:43:23,664 INFO [default] returning a pointer to 66
+
+2023-11-08 18:43:23,664 INFO [default] Start: bool DLinkedList<T>::DeleteAtHead() [with T = int]
+
+2023-11-08 18:43:23,664 INFO [default] Deleting head node
+
+2023-11-08 18:43:23,664 INFO [default] End:bool DLinkedList<T>::DeleteAtHead() [with T = int]
+
+2023-11-08 18:43:24,976 INFO [default] Start: std::string DLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-08 18:43:24,976 INFO [default] End: std::string DLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-08 18:43:24,976 INFO [default] Returning: DList:
+head:0x55556b920a40
+tail:0x55556b91fec0
+node:0x55556b920a40 data:55   prev:0   next:0x55556b9201f0
+node:0x55556b9201f0 data:44   prev:0x55556b920a40   next:0x55556b91fec0
+node:0x55556b91fec0 data:33   prev:0x55556b9201f0   next:0
+Memory Usage:8 + (3 * 32): 104
+
+
+2023-11-08 18:43:29,232 INFO [default] Start:DLinkedList<T>::~DLinkedList() [with T = int]
+
+2023-11-08 18:43:29,232 INFO [default] creating p1, setting p1 to head.
+
+2023-11-08 18:43:29,232 INFO [default] start of loop
+
+2023-11-08 18:43:29,232 INFO [default] creating p2, setting p2 to p1
+
+2023-11-08 18:43:29,232 INFO [default] p2: 0x55556b920a40
+
+2023-11-08 18:43:29,233 INFO [default] deleting node with data=55
+
+2023-11-08 18:43:29,233 INFO [default] deleting p2
+
+2023-11-08 18:43:29,233 INFO [default] start of loop
+
+2023-11-08 18:43:29,233 INFO [default] creating p2, setting p2 to p1
+
+2023-11-08 18:43:29,233 INFO [default] p2: 0x55556b9201f0
+
+2023-11-08 18:43:29,233 INFO [default] deleting node with data=44
+
+2023-11-08 18:43:29,233 INFO [default] deleting p2
+
+2023-11-08 18:43:29,233 INFO [default] start of loop
+
+2023-11-08 18:43:29,233 INFO [default] creating p2, setting p2 to p1
+
+2023-11-08 18:43:29,233 INFO [default] p2: 0x55556b91fec0
+
+2023-11-08 18:43:29,233 INFO [default] deleting node with data=33
+
+2023-11-08 18:43:29,233 INFO [default] deleting p2
+
+2023-11-08 18:43:29,233 INFO [default] End:DLinkedList<T>::~DLinkedList() [with T = int]
+

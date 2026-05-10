@@ -1,0 +1,43 @@
+2023-11-08 18:23:43,462 INFO [default] Start DLinkedList<T>::DLinkedList() [with T = int]
+
+2023-11-08 18:23:43,462 INFO [default] End DLinkedList<T>::DLinkedList() [with T = int]
+
+2023-11-08 18:23:45,939 INFO [default] Start bool DLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-08 18:23:45,939 INFO [default] if head is null , this is the first node inserted
+ set head and tail to new node and return true
+2023-11-08 18:23:45,939 INFO [default] Returning: true 
+
+2023-11-08 18:23:48,051 INFO [default] Start std::string DLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-08 18:23:48,051 INFO [default] End std::string DLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-08 18:23:48,051 INFO [default] Returning head: 0x55815853c150
+tail: 0x55815853c150
+node:0x55815853c150 data:1 prev: 0 next: 0
+
+Memory Usage: 8 + 8 + ( 1 * 24 )
+
+
+2023-11-08 18:23:49,715 INFO [default] Start bool DLinkedList<T>::DeleteAtHead() [with T = int]
+
+2023-11-08 18:23:51,603 INFO [default] Start std::string DLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-08 18:23:51,603 INFO [default] End std::string DLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-08 18:23:51,603 INFO [default] Returning head: 0
+tail: 0
+
+Memory Usage: 8 + 8 + ( 0 * 24 )
+
+
+2023-11-08 18:23:54,195 INFO [default] Start DLinkedList<T>::~DLinkedList() [with T = int]
+
+2023-11-08 18:23:54,195 INFO [default] P1:0
+
+2023-11-08 18:23:54,195 INFO [default] P2:0
+
+2023-11-08 18:23:54,195 INFO [default] starting loop
+
+2023-11-08 18:23:54,195 INFO [default] End DLinkedList<T>::~DLinkedList() [with T = int]
+

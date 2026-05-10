@@ -1,0 +1,252 @@
+2023-11-13 17:25:56,928 INFO [default] START: Shape::Shape()
+
+2023-11-13 17:25:56,928 INFO [default] END: Shape::Shape()
+
+2023-11-13 17:25:56,928 INFO [default] START: Line::Line()
+
+2023-11-13 17:25:56,928 INFO [default] END: Line::Line()
+
+2023-11-13 17:25:56,928 INFO [default] START: Rectangle::Rectangle()
+
+2023-11-13 17:25:56,928 INFO [default] END: Rectangle::Rectangle()
+
+2023-11-13 17:25:56,928 INFO [default] START: Rectangular_Prism::Rectangular_Prism()
+
+2023-11-13 17:25:56,928 INFO [default] END: Rectangular_Prism::Rectangular_Prism()
+
+2023-11-13 17:25:56,928 INFO [default] START: std::string Rectangular_Prism::ToString()
+
+2023-11-13 17:25:56,928 INFO [default] START: double Rectangular_Prism::Area()
+
+2023-11-13 17:25:56,928 INFO [default] END: double Rectangular_Prism::Area()
+
+2023-11-13 17:25:56,928 INFO [default] START: double Rectangular_Prism::Volume()
+
+2023-11-13 17:25:56,928 INFO [default] START: double Rectangle::Area()
+
+2023-11-13 17:25:56,928 INFO [default] END: double Rectangle::Area()
+
+2023-11-13 17:25:56,928 INFO [default] END: double Rectangular_Prism::Volume()
+
+2023-11-13 17:25:56,928 INFO [default] END: std::string Rectangular_Prism::ToString()
+
+2023-11-13 17:25:56,928 INFO [default] Returning: Rectangular Prism: 
+Length: 0
+Width: 0
+Depth: 0
+Area: 0
+Volume: 0
+
+
+2023-11-13 17:25:56,928 INFO [default] START: void Line::SetLength(double)
+
+2023-11-13 17:25:56,928 INFO [default] END: void Line::SetLength(double)
+
+2023-11-13 17:25:56,928 INFO [default] START: void Rectangle::SetWidth(double)
+
+2023-11-13 17:25:56,928 INFO [default] END: void Rectangle::SetWidth(double)
+
+2023-11-13 17:25:56,928 INFO [default] START: void Rectangular_Prism::SetDepth(double)
+
+2023-11-13 17:25:56,928 INFO [default] END: void Rectangular_Prism::SetDepth(double)
+
+2023-11-13 17:25:56,928 INFO [default] START: std::string Rectangular_Prism::ToString()
+
+2023-11-13 17:25:56,928 INFO [default] START: double Rectangular_Prism::Area()
+
+2023-11-13 17:25:56,928 INFO [default] END: double Rectangular_Prism::Area()
+
+2023-11-13 17:25:56,928 INFO [default] START: double Rectangular_Prism::Volume()
+
+2023-11-13 17:25:56,928 INFO [default] START: double Rectangle::Area()
+
+2023-11-13 17:25:56,929 INFO [default] END: double Rectangle::Area()
+
+2023-11-13 17:25:56,929 INFO [default] END: double Rectangular_Prism::Volume()
+
+2023-11-13 17:25:56,929 INFO [default] END: std::string Rectangular_Prism::ToString()
+
+2023-11-13 17:25:56,929 INFO [default] Returning: Rectangular Prism: 
+Length: 0
+Width: 0
+Depth: 0
+Area: 0
+Volume: 0
+
+
+2023-11-13 17:25:56,929 INFO [default] START: void Line::SetLength(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: void Line::SetLength(double)
+
+2023-11-13 17:25:56,929 INFO [default] START: void Rectangle::SetWidth(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: void Rectangle::SetWidth(double)
+
+2023-11-13 17:25:56,929 INFO [default] START: void Rectangular_Prism::SetDepth(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: void Rectangular_Prism::SetDepth(double)
+
+2023-11-13 17:25:56,929 INFO [default] START: std::string Rectangular_Prism::ToString()
+
+2023-11-13 17:25:56,929 INFO [default] START: double Rectangular_Prism::Area()
+
+2023-11-13 17:25:56,929 INFO [default] END: double Rectangular_Prism::Area()
+
+2023-11-13 17:25:56,929 INFO [default] START: double Rectangular_Prism::Volume()
+
+2023-11-13 17:25:56,929 INFO [default] START: double Rectangle::Area()
+
+2023-11-13 17:25:56,929 INFO [default] END: double Rectangle::Area()
+
+2023-11-13 17:25:56,929 INFO [default] END: double Rectangular_Prism::Volume()
+
+2023-11-13 17:25:56,929 INFO [default] END: std::string Rectangular_Prism::ToString()
+
+2023-11-13 17:25:56,929 INFO [default] Returning: Rectangular Prism: 
+Length: 5
+Width: 7
+Depth: 8
+Area: 262
+Volume: 280
+
+
+2023-11-13 17:25:56,929 INFO [default] START: Shape::Shape()
+
+2023-11-13 17:25:56,929 INFO [default] END: Shape::Shape()
+
+2023-11-13 17:25:56,929 INFO [default] START: Line::Line(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: Line::Line(double)
+
+2023-11-13 17:25:56,929 INFO [default] START: void Line::SetLength(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: void Line::SetLength(double)
+
+2023-11-13 17:25:56,929 INFO [default] START: Rectangle::Rectangle(double, double)
+
+2023-11-13 17:25:56,929 INFO [default] START: void Rectangle::SetWidth(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: void Rectangle::SetWidth(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: Rectangle::Rectangle(double, double)
+
+2023-11-13 17:25:56,929 INFO [default] START: Rectangular_Prism::Rectangular_Prism(double, double, double)
+
+2023-11-13 17:25:56,929 INFO [default] END: Rectangular_Prism::Rectangular_Prism(double, double, double)
+
+2023-11-13 17:25:56,929 INFO [default] START: void Rectangular_Prism::SetDepth(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: void Rectangular_Prism::SetDepth(double)
+
+2023-11-13 17:25:56,929 INFO [default] START: std::string Rectangular_Prism::ToString()
+
+2023-11-13 17:25:56,929 INFO [default] START: double Rectangular_Prism::Area()
+
+2023-11-13 17:25:56,929 INFO [default] END: double Rectangular_Prism::Area()
+
+2023-11-13 17:25:56,929 INFO [default] START: double Rectangular_Prism::Volume()
+
+2023-11-13 17:25:56,929 INFO [default] START: double Rectangle::Area()
+
+2023-11-13 17:25:56,929 INFO [default] END: double Rectangle::Area()
+
+2023-11-13 17:25:56,929 INFO [default] END: double Rectangular_Prism::Volume()
+
+2023-11-13 17:25:56,929 INFO [default] END: std::string Rectangular_Prism::ToString()
+
+2023-11-13 17:25:56,929 INFO [default] Returning: Rectangular Prism: 
+Length: 6
+Width: 9
+Depth: 5
+Area: 258
+Volume: 270
+
+
+2023-11-13 17:25:56,929 INFO [default] START: Shape::Shape()
+
+2023-11-13 17:25:56,929 INFO [default] END: Shape::Shape()
+
+2023-11-13 17:25:56,929 INFO [default] START: Line::Line(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: Line::Line(double)
+
+2023-11-13 17:25:56,929 INFO [default] START: void Line::SetLength(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: void Line::SetLength(double)
+
+2023-11-13 17:25:56,929 INFO [default] START: Rectangle::Rectangle(double, double)
+
+2023-11-13 17:25:56,929 INFO [default] START: void Rectangle::SetWidth(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: void Rectangle::SetWidth(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: Rectangle::Rectangle(double, double)
+
+2023-11-13 17:25:56,929 INFO [default] START: Rectangular_Prism::Rectangular_Prism(double, double, double)
+
+2023-11-13 17:25:56,929 INFO [default] END: Rectangular_Prism::Rectangular_Prism(double, double, double)
+
+2023-11-13 17:25:56,929 INFO [default] START: void Rectangular_Prism::SetDepth(double)
+
+2023-11-13 17:25:56,929 INFO [default] END: void Rectangular_Prism::SetDepth(double)
+
+2023-11-13 17:25:56,929 INFO [default] START: std::string Rectangular_Prism::ToString()
+
+2023-11-13 17:25:56,929 INFO [default] START: double Rectangular_Prism::Area()
+
+2023-11-13 17:25:56,929 INFO [default] END: double Rectangular_Prism::Area()
+
+2023-11-13 17:25:56,929 INFO [default] START: double Rectangular_Prism::Volume()
+
+2023-11-13 17:25:56,929 INFO [default] START: double Rectangle::Area()
+
+2023-11-13 17:25:56,929 INFO [default] END: double Rectangle::Area()
+
+2023-11-13 17:25:56,929 INFO [default] END: double Rectangular_Prism::Volume()
+
+2023-11-13 17:25:56,929 INFO [default] END: std::string Rectangular_Prism::ToString()
+
+2023-11-13 17:25:56,929 INFO [default] Returning: Rectangular Prism: 
+Length: 0
+Width: 0
+Depth: 0
+Area: 0
+Volume: 0
+
+
+2023-11-13 17:25:56,929 INFO [default] START: Rectangle::~Rectangle()
+
+2023-11-13 17:25:56,929 INFO [default] END: Rectangle::~Rectangle()
+
+2023-11-13 17:25:56,929 INFO [default] START: Line::~Line()
+
+2023-11-13 17:25:56,929 INFO [default] END: Line::~Line()
+
+2023-11-13 17:25:56,929 INFO [default] START: Shape::~Shape()
+
+2023-11-13 17:25:56,929 INFO [default] END: Shape::~Shape()
+
+2023-11-13 17:25:56,929 INFO [default] START: Rectangle::~Rectangle()
+
+2023-11-13 17:25:56,929 INFO [default] END: Rectangle::~Rectangle()
+
+2023-11-13 17:25:56,929 INFO [default] START: Line::~Line()
+
+2023-11-13 17:25:56,929 INFO [default] END: Line::~Line()
+
+2023-11-13 17:25:56,929 INFO [default] START: Shape::~Shape()
+
+2023-11-13 17:25:56,929 INFO [default] END: Shape::~Shape()
+
+2023-11-13 17:25:56,929 INFO [default] START: Rectangle::~Rectangle()
+
+2023-11-13 17:25:56,929 INFO [default] END: Rectangle::~Rectangle()
+
+2023-11-13 17:25:56,929 INFO [default] START: Line::~Line()
+
+2023-11-13 17:25:56,929 INFO [default] END: Line::~Line()
+
+2023-11-13 17:25:56,929 INFO [default] START: Shape::~Shape()
+
+2023-11-13 17:25:56,929 INFO [default] END: Shape::~Shape()
+

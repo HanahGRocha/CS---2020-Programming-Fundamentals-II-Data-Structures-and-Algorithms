@@ -1,0 +1,26 @@
+2023-08-28 19:17:23,154 INFO [default] at line 39 calling IsPrime(37)
+
+2023-08-28 19:17:23,154 INFO [default] at line 43 calling IsEven(37)
+
+2023-08-28 19:17:23,154 INFO [default] at line 47 calling IsOdd(37)
+
+2023-08-28 19:17:23,154 INFO [default] at line 39 calling IsPrime(17)
+
+2023-08-28 19:17:23,154 INFO [default] at line 43 calling IsEven(17)
+
+2023-08-28 19:17:23,154 INFO [default] at line 47 calling IsOdd(17)
+
+2023-08-28 19:17:23,155 INFO [default] at line 39 calling IsPrime(45)
+
+2023-08-28 19:17:23,155 INFO [default] at line 43 calling IsEven(45)
+
+2023-08-28 19:17:23,155 INFO [default] at line 47 calling IsOdd(45)
+
+2023-08-28 19:17:23,155 INFO [default] at line 39 calling IsPrime(10)
+
+2023-08-28 19:17:23,155 INFO [default] at line 43 calling IsEven(10)
+
+2023-08-28 19:17:23,155 INFO [default] at line 47 calling IsOdd(10)
+
+2023-08-28 19:17:23,155 INFO [default] at line 39 calling IsPrime(20)
+

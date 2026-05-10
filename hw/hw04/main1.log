@@ -1,0 +1,492 @@
+2023-09-25 17:36:03,347 INFO [default] START: void PrintArray(T*, int) [with T = int]
+
+2023-09-25 17:36:03,347 INFO [default] START PARAMS: 0x7ffc32bceb10,10
+
+2023-09-25 17:36:03,347 INFO [default] Inside Loop, counter = 0
+
+2023-09-25 17:36:03,347 INFO [default] Inside Loop, counter = 1
+
+2023-09-25 17:36:03,347 INFO [default] Inside Loop, counter = 2
+
+2023-09-25 17:36:03,347 INFO [default] Inside Loop, counter = 3
+
+2023-09-25 17:36:03,347 INFO [default] Inside Loop, counter = 4
+
+2023-09-25 17:36:03,347 INFO [default] Inside Loop, counter = 5
+
+2023-09-25 17:36:03,347 INFO [default] Inside Loop, counter = 6
+
+2023-09-25 17:36:03,347 INFO [default] Inside Loop, counter = 7
+
+2023-09-25 17:36:03,347 INFO [default] Inside Loop, counter = 8
+
+2023-09-25 17:36:03,347 INFO [default] Inside Loop, counter = 9
+
+2023-09-25 17:36:03,347 INFO [default] END: void PrintArray(T*, int) [with T = int]
+
+2023-09-25 17:36:03,347 INFO [default] END PARAMS: 0x7ffc32bceb10,10
+
+2023-09-25 17:36:03,347 INFO [default] START: void FillArrayWithRandom(T*, int, T, T) [with T = int]
+
+2023-09-25 17:36:03,347 INFO [default] START PARAMS: 0x7ffc32bceb10,10,50,60
+
+2023-09-25 17:36:03,347 INFO [default] Storing 5 to position 0
+
+2023-09-25 17:36:03,347 INFO [default] Storing 10 to position 1
+
+2023-09-25 17:36:03,347 INFO [default] Storing 15 to position 2
+
+2023-09-25 17:36:03,347 INFO [default] Storing 20 to position 3
+
+2023-09-25 17:36:03,347 INFO [default] Storing 25 to position 4
+
+2023-09-25 17:36:03,347 INFO [default] Storing 30 to position 5
+
+2023-09-25 17:36:03,347 INFO [default] Storing 35 to position 6
+
+2023-09-25 17:36:03,347 INFO [default] Storing 40 to position 7
+
+2023-09-25 17:36:03,347 INFO [default] Storing 45 to position 8
+
+2023-09-25 17:36:03,348 INFO [default] Storing 50 to position 9
+
+2023-09-25 17:36:03,348 INFO [default] END: void FillArrayWithRandom(T*, int, T, T) [with T = int]
+
+2023-09-25 17:36:03,348 INFO [default] END PARAMS: 0x7ffc32bceb10,10,50,60
+
+2023-09-25 17:36:03,348 INFO [default] START: void PrintArray(T*, int) [with T = int]
+
+2023-09-25 17:36:03,348 INFO [default] START PARAMS: 0x7ffc32bceb10,10
+
+2023-09-25 17:36:03,348 INFO [default] Inside Loop, counter = 0
+
+2023-09-25 17:36:03,348 INFO [default] Inside Loop, counter = 1
+
+2023-09-25 17:36:03,348 INFO [default] Inside Loop, counter = 2
+
+2023-09-25 17:36:03,348 INFO [default] Inside Loop, counter = 3
+
+2023-09-25 17:36:03,348 INFO [default] Inside Loop, counter = 4
+
+2023-09-25 17:36:03,348 INFO [default] Inside Loop, counter = 5
+
+2023-09-25 17:36:03,348 INFO [default] Inside Loop, counter = 6
+
+2023-09-25 17:36:03,348 INFO [default] Inside Loop, counter = 7
+
+2023-09-25 17:36:03,348 INFO [default] Inside Loop, counter = 8
+
+2023-09-25 17:36:03,348 INFO [default] Inside Loop, counter = 9
+
+2023-09-25 17:36:03,348 INFO [default] END: void PrintArray(T*, int) [with T = int]
+
+2023-09-25 17:36:03,348 INFO [default] END PARAMS: 0x7ffc32bceb10,10
+
+2023-09-25 17:36:03,348 INFO [default] START: void FillArrayWithRandom(T*, int, T, T) [with T = int]
+
+2023-09-25 17:36:03,348 INFO [default] START PARAMS: 0x7ffc32bceb10,10,50,600
+
+2023-09-25 17:36:03,348 INFO [default] Storing 58 to position 0
+
+2023-09-25 17:36:03,348 INFO [default] Storing 52 to position 1
+
+2023-09-25 17:36:03,348 INFO [default] Storing 56 to position 2
+
+2023-09-25 17:36:03,348 INFO [default] Storing 60 to position 3
+
+2023-09-25 17:36:03,348 INFO [default] Storing 56 to position 4
+
+2023-09-25 17:36:03,348 INFO [default] Storing 50 to position 5
+
+2023-09-25 17:36:03,348 INFO [default] Storing 59 to position 6
+
+2023-09-25 17:36:03,348 INFO [default] Storing 60 to position 7
+
+2023-09-25 17:36:03,348 INFO [default] Storing 60 to position 8
+
+2023-09-25 17:36:03,348 INFO [default] Storing 50 to position 9
+
+2023-09-25 17:36:03,348 INFO [default] END: void FillArrayWithRandom(T*, int, T, T) [with T = int]
+
+2023-09-25 17:36:03,348 INFO [default] END PARAMS: 0x7ffc32bceb10,10,50,600
+
+2023-09-25 17:36:03,348 INFO [default] START: void PrintArray(T*, int) [with T = int]
+
+2023-09-25 17:36:03,348 INFO [default] START PARAMS: 0x7ffc32bceb10,10
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 0
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 1
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 2
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 3
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 4
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 5
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 6
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 7
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 8
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 9
+
+2023-09-25 17:36:03,349 INFO [default] END: void PrintArray(T*, int) [with T = int]
+
+2023-09-25 17:36:03,349 INFO [default] END PARAMS: 0x7ffc32bceb10,10
+
+2023-09-25 17:36:03,349 INFO [default] START: T LargestInArray(const T*, int) [with T = int]
+
+2023-09-25 17:36:03,349 INFO [default] START PARAMS: 0x7ffc32bceb10,10
+
+2023-09-25 17:36:03,349 INFO [default] END: T LargestInArray(const T*, int) [with T = int]
+
+2023-09-25 17:36:03,349 INFO [default] Returning 584
+
+2023-09-25 17:36:03,349 INFO [default] START: T SmallestInArray(const T*, int) [with T = int]
+
+2023-09-25 17:36:03,349 INFO [default] START PARAMS: 0x7ffc32bceb10,10
+
+2023-09-25 17:36:03,349 INFO [default] END: T SmallestInArray(const T*, int) [with T = int]
+
+2023-09-25 17:36:03,349 INFO [default] Returning 101
+
+2023-09-25 17:36:03,349 INFO [default] START: void PrintArray(T*, int) [with T = int]
+
+2023-09-25 17:36:03,349 INFO [default] START PARAMS: 0x7ffc32bceb10,10
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 0
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 1
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 2
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 3
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 4
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 5
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 6
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 7
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 8
+
+2023-09-25 17:36:03,349 INFO [default] Inside Loop, counter = 9
+
+2023-09-25 17:36:03,349 INFO [default] END: void PrintArray(T*, int) [with T = int]
+
+2023-09-25 17:36:03,349 INFO [default] END PARAMS: 0x7ffc32bceb10,10
+
+2023-09-25 17:36:03,349 INFO [default] START: void SortDescending(T*, int) [with T = int]
+
+2023-09-25 17:36:03,349 INFO [default] START PARAMS: 0x7ffc32bceb10,10
+
+2023-09-25 17:36:03,349 INFO [default] Comparing Position 0 with 1.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 171 and 162.
+
+2023-09-25 17:36:03,349 INFO [default] Comparing Position 1 with 2.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 162 and 101.
+
+2023-09-25 17:36:03,349 INFO [default] Comparing Position 2 with 3.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 538.
+
+2023-09-25 17:36:03,349 INFO [default] Swapping Values at Position 2 with 3.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 538.
+
+2023-09-25 17:36:03,349 INFO [default] Comparing Position 3 with 4.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 406.
+
+2023-09-25 17:36:03,349 INFO [default] Swapping Values at Position 3 with 4.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 406.
+
+2023-09-25 17:36:03,349 INFO [default] Comparing Position 4 with 5.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 368.
+
+2023-09-25 17:36:03,349 INFO [default] Swapping Values at Position 4 with 5.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 368.
+
+2023-09-25 17:36:03,349 INFO [default] Comparing Position 5 with 6.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 189.
+
+2023-09-25 17:36:03,349 INFO [default] Swapping Values at Position 5 with 6.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 189.
+
+2023-09-25 17:36:03,349 INFO [default] Comparing Position 6 with 7.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 584.
+
+2023-09-25 17:36:03,349 INFO [default] Swapping Values at Position 6 with 7.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 584.
+
+2023-09-25 17:36:03,349 INFO [default] Comparing Position 7 with 8.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 388.
+
+2023-09-25 17:36:03,349 INFO [default] Swapping Values at Position 7 with 8.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 388.
+
+2023-09-25 17:36:03,349 INFO [default] Comparing Position 8 with 9.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 493.
+
+2023-09-25 17:36:03,349 INFO [default] Swapping Values at Position 8 with 9.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 101 and 493.
+
+2023-09-25 17:36:03,349 INFO [default] Comparing Position 0 with 1.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 171 and 162.
+
+2023-09-25 17:36:03,349 INFO [default] Comparing Position 1 with 2.
+
+2023-09-25 17:36:03,349 INFO [default] The values are 162 and 538.
+
+2023-09-25 17:36:03,349 INFO [default] Swapping Values at Position 1 with 2.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 538.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 2 with 3.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 406.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 2 with 3.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 406.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 3 with 4.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 368.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 3 with 4.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 368.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 4 with 5.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 189.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 4 with 5.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 189.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 5 with 6.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 584.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 5 with 6.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 584.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 6 with 7.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 388.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 6 with 7.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 388.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 7 with 8.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 493.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 7 with 8.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 162 and 493.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 0 with 1.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 538.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 0 with 1.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 538.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 1 with 2.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 406.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 1 with 2.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 406.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 2 with 3.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 368.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 2 with 3.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 368.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 3 with 4.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 189.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 3 with 4.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 189.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 4 with 5.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 584.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 4 with 5.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 584.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 5 with 6.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 388.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 5 with 6.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 388.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 6 with 7.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 493.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 6 with 7.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 171 and 493.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 0 with 1.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 538 and 406.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 1 with 2.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 406 and 368.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 2 with 3.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 368 and 189.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 3 with 4.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 189 and 584.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 3 with 4.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 189 and 584.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 4 with 5.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 189 and 388.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 4 with 5.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 189 and 388.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 5 with 6.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 189 and 493.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 5 with 6.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 189 and 493.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 0 with 1.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 538 and 406.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 1 with 2.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 406 and 368.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 2 with 3.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 368 and 584.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 2 with 3.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 368 and 584.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 3 with 4.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 368 and 388.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 3 with 4.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 368 and 388.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 4 with 5.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 368 and 493.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 4 with 5.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 368 and 493.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 0 with 1.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 538 and 406.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 1 with 2.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 406 and 584.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 1 with 2.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 406 and 584.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 2 with 3.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 406 and 388.
+
+2023-09-25 17:36:03,350 INFO [default] Comparing Position 3 with 4.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 388 and 493.
+
+2023-09-25 17:36:03,350 INFO [default] Swapping Values at Position 3 with 4.
+
+2023-09-25 17:36:03,350 INFO [default] The values are 388 and 493.
+
+2023-09-25 17:36:03,351 INFO [default] Comparing Position 0 with 1.
+
+2023-09-25 17:36:03,351 INFO [default] The values are 538 and 584.
+
+2023-09-25 17:36:03,351 INFO [default] Swapping Values at Position 0 with 1.
+
+2023-09-25 17:36:03,351 INFO [default] The values are 538 and 584.
+
+2023-09-25 17:36:03,351 INFO [default] Comparing Position 1 with 2.
+
+2023-09-25 17:36:03,351 INFO [default] The values are 538 and 406.
+
+2023-09-25 17:36:03,351 INFO [default] Comparing Position 2 with 3.
+
+2023-09-25 17:36:03,351 INFO [default] The values are 406 and 493.
+
+2023-09-25 17:36:03,351 INFO [default] Swapping Values at Position 2 with 3.
+
+2023-09-25 17:36:03,351 INFO [default] The values are 406 and 493.
+
+2023-09-25 17:36:03,351 INFO [default] Comparing Position 0 with 1.
+
+2023-09-25 17:36:03,351 INFO [default] The values are 584 and 538.
+
+2023-09-25 17:36:03,351 INFO [default] Comparing Position 1 with 2.
+
+2023-09-25 17:36:03,351 INFO [default] The values are 538 and 493.
+
+2023-09-25 17:36:03,351 INFO [default] END: void SortDescending(T*, int) [with T = int]
+
+2023-09-25 17:36:03,351 INFO [default] END PARAMS: 0x7ffc32bceb10,10
+

@@ -1,0 +1,42 @@
+2023-10-23 18:21:54,368 INFO [default] Start: void demo<T>::setData(T) [with T = int]
+
+2023-10-23 18:21:54,368 INFO [default] End: void demo<T>::setData(T) [with T = int]
+
+2023-10-23 18:21:54,368 INFO [default] Start: T demo<T>::getData() const [with T = int]
+
+2023-10-23 18:21:54,368 INFO [default] End: T demo<T>::getData() const [with T = int]
+
+2023-10-23 18:21:54,368 INFO [default] Returning: 99
+
+2023-10-23 18:21:54,368 INFO [default] Start: std::ostream& operator<<(std::ostream&, demo<int>&)
+
+2023-10-23 18:21:54,368 INFO [default] End: std::ostream& operator<<(std::ostream&, demo<int>&)
+
+2023-10-23 18:21:54,368 INFO [default] Start: void demo<T>::setData(T) [with T = double]
+
+2023-10-23 18:21:54,368 INFO [default] End: void demo<T>::setData(T) [with T = double]
+
+2023-10-23 18:21:54,368 INFO [default] Start: T demo<T>::getData() const [with T = double]
+
+2023-10-23 18:21:54,368 INFO [default] End: T demo<T>::getData() const [with T = double]
+
+2023-10-23 18:21:54,368 INFO [default] Returning: 99.99
+
+2023-10-23 18:21:54,368 INFO [default] Start: std::ostream& operator<<(std::ostream&, demo<double>&)
+
+2023-10-23 18:21:54,368 INFO [default] End: std::ostream& operator<<(std::ostream&, demo<double>&)
+
+2023-10-23 18:21:54,368 INFO [default] Start: void demo<T>::setData(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-23 18:21:54,368 INFO [default] End: void demo<T>::setData(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-23 18:21:54,368 INFO [default] Start: T demo<T>::getData() const [with T = std::__cxx11::basic_string<char>]
+
+2023-10-23 18:21:54,368 INFO [default] End: T demo<T>::getData() const [with T = std::__cxx11::basic_string<char>]
+
+2023-10-23 18:21:54,368 INFO [default] Returning: monkey
+
+2023-10-23 18:21:54,368 INFO [default] Start: std::ostream& operator<<(std::ostream&, demo<std::__cxx11::basic_string<char> >&)
+
+2023-10-23 18:21:54,368 INFO [default] End: std::ostream& operator<<(std::ostream&, demo<std::__cxx11::basic_string<char> >&)
+

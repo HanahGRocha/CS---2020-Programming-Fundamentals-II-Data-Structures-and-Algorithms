@@ -1,0 +1,156 @@
+2023-11-05 13:41:29,741 INFO [default] Start SLinkedList<T>::SLinkedList() [with T = int]
+
+2023-11-05 13:41:29,741 INFO [default] set head to nullptr Start 
+
+2023-11-05 13:41:29,741 INFO [default] End SLinkedList<T>::SLinkedList() [with T = int]
+
+2023-11-05 13:41:57,507 INFO [default] Start bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-05 13:41:57,507 INFO [default] creating a new node
+
+2023-11-05 13:41:57,507 INFO [default] Setting next in the new node to head
+
+2023-11-05 13:41:57,507 INFO [default] Set head to point to the new node
+
+2023-11-05 13:41:57,507 INFO [default] End bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-05 13:41:57,507 INFO [default] Start bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-05 13:41:57,507 INFO [default] creating a new node
+
+2023-11-05 13:41:57,507 INFO [default] Setting next in the new node to head
+
+2023-11-05 13:41:57,507 INFO [default] Set head to point to the new node
+
+2023-11-05 13:41:57,507 INFO [default] End bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-05 13:41:57,507 INFO [default] Start bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-05 13:41:57,507 INFO [default] creating a new node
+
+2023-11-05 13:41:57,508 INFO [default] Setting next in the new node to head
+
+2023-11-05 13:41:57,508 INFO [default] Set head to point to the new node
+
+2023-11-05 13:41:57,508 INFO [default] End bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-05 13:41:57,508 INFO [default] Start bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-05 13:41:57,508 INFO [default] creating a new node
+
+2023-11-05 13:41:57,508 INFO [default] Setting next in the new node to head
+
+2023-11-05 13:41:57,508 INFO [default] Set head to point to the new node
+
+2023-11-05 13:41:57,508 INFO [default] End bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-05 13:41:57,508 INFO [default] Start bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-05 13:41:57,508 INFO [default] creating a new node
+
+2023-11-05 13:41:57,508 INFO [default] Setting next in the new node to head
+
+2023-11-05 13:41:57,508 INFO [default] Set head to point to the new node
+
+2023-11-05 13:41:57,508 INFO [default] End bool SLinkedList<T>::Insert(T) [with T = int]
+
+2023-11-05 13:42:10,753 INFO [default] Start bool SLinkedList<T>::Delete(T) [with T = int]
+
+2023-11-05 13:42:10,753 INFO [default] if the list is empty return false
+
+2023-11-05 13:42:10,753 INFO [default] create pointer1 and pointer2
+ set pointer1 to head
+set pointer2 to head->next
+2023-11-05 13:42:10,753 INFO [default] if head->data  is the value we are looking for delete head, set head to pointer2 and return true
+
+2023-11-05 13:42:10,753 INFO [default] start while loop, while pointer2 is not nullpointer
+ if pointer2->data is the value we want set pointer1->next to pointer2->next, delete pointer2 and return true
+
+2023-11-05 13:42:10,753 INFO [default] move both pointers forward in the list ie.. p=p->next
+end while loop
+2023-11-05 13:42:10,753 INFO [default] End bool SLinkedList<T>::Delete(T) [with T = int]
+
+2023-11-05 13:42:31,493 INFO [default] Start bool SLinkedList<T>::DeleteEnd() [with T = int]
+
+2023-11-05 13:42:31,493 INFO [default] if list is empty (head==nullptr) return false
+
+2023-11-05 13:42:31,493 INFO [default] if there is only one node (head->next==nullptr) , just delete head and set it to the nullptr
+
+2023-11-05 13:42:31,493 INFO [default] create pointer1 and pointer2
+ set pointer1 to head
+set pointer2 to head->next
+2023-11-05 13:42:31,493 INFO [default] start while pointer2->next not nullpointer
+move both pointers forward in the list ie.. p=p->next
+end while loop
+2023-11-05 13:42:31,493 INFO [default] now we are ready to delete the last value
+set pointer1->next to nullptr
+
+2023-11-05 13:42:31,493 INFO [default] delete pointer2
+
+2023-11-05 13:42:31,493 INFO [default] End bool SLinkedList<T>::DeleteEnd() [with T = int]
+
+2023-11-05 13:42:41,895 INFO [default] Start std::string SLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-05 13:42:41,895 INFO [default] End std::string SLinkedList<T>::ToString() [with T = int; std::string = std::__cxx11::basic_string<char>]
+
+2023-11-05 13:43:13,528 INFO [default] Start bool SLinkedList<T>::Contains(T) [with T = int]
+
+2023-11-05 13:43:13,528 INFO [default] call search , if result == nullptr then return false, else truebool SLinkedList<T>::Contains(T) [with T = int]
+
+2023-11-05 13:43:13,528 INFO [default] Start SLinkedList<T>::SListNode* SLinkedList<T>::Search(T) [with T = int]
+
+2023-11-05 13:43:13,528 INFO [default] End SLinkedList<T>::SListNode* SLinkedList<T>::Search(T) [with T = int]
+
+2023-11-05 13:43:13,528 INFO [default] End bool SLinkedList<T>::Contains(T) [with T = int]
+
+2023-11-05 13:43:32,692 INFO [default] Start T& SLinkedList<T>::Front() [with T = int]
+
+2023-11-05 13:43:32,692 INFO [default] End T& SLinkedList<T>::Front() [with T = int]
+
+2023-11-05 13:43:35,131 INFO [default] Start T& SLinkedList<T>::Back() [with T = int]
+
+2023-11-05 13:43:35,131 INFO [default] if list empty throw exception
+
+2023-11-05 13:43:35,131 INFO [default] create a temp pointer , set to head
+ increment while pointer->next != nullptr, set pointer->next to new SListNode 
+
+2023-11-05 13:43:35,131 INFO [default] End T& SLinkedList<T>::Back() [with T = int]
+
+2023-11-05 13:43:44,211 INFO [default] Start SLinkedList<T>::~SLinkedList() [with T = int]
+
+2023-11-05 13:43:44,211 INFO [default]  set pointer1 to the head
+
+2023-11-05 13:43:44,211 INFO [default]  start while loop .. while pointer1 not the nullptr
+
+2023-11-05 13:43:44,211 INFO [default]  set pointer2 to pointer1
+
+2023-11-05 13:43:44,211 INFO [default]  set pointer1 to pointer1->next
+
+2023-11-05 13:43:44,211 INFO [default] Deleting node containing 5
+
+2023-11-05 13:43:44,211 INFO [default] delete pointer1 5
+
+2023-11-05 13:43:44,211 INFO [default] end of while loop -2098704882
+
+2023-11-05 13:43:44,211 INFO [default]  set pointer2 to pointer1
+
+2023-11-05 13:43:44,211 INFO [default]  set pointer1 to pointer1->next
+
+2023-11-05 13:43:44,211 INFO [default] Deleting node containing 4
+
+2023-11-05 13:43:44,211 INFO [default] delete pointer1 4
+
+2023-11-05 13:43:44,211 INFO [default] end of while loop -2098706946
+
+2023-11-05 13:43:44,211 INFO [default]  set pointer2 to pointer1
+
+2023-11-05 13:43:44,211 INFO [default]  set pointer1 to pointer1->next
+
+2023-11-05 13:43:44,211 INFO [default] Deleting node containing 2
+
+2023-11-05 13:43:44,211 INFO [default] delete pointer1 2
+
+2023-11-05 13:43:44,211 INFO [default] end of while loop -2098706978
+
+2023-11-05 13:43:44,211 INFO [default] End SLinkedList<T>::~SLinkedList() [with T = int]
+

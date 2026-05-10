@@ -1,0 +1,8 @@
+2023-10-29 15:03:31,316 INFO [default] Start Stack<T>::Stack(int) [with T = CFraction]
+
+2023-10-29 15:03:31,317 INFO [default] End Stack<T>::Stack(int) [with T = CFraction]
+
+2023-10-29 15:04:05,480 INFO [default] Start Stack<T>::~Stack() [with T = CFraction]
+
+2023-10-29 15:04:05,481 INFO [default] End Stack<T>::~Stack() [with T = CFraction]
+

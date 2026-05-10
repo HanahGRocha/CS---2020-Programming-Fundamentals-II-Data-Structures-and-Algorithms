@@ -1,0 +1,444 @@
+2023-11-29 19:04:50,416 INFO [default] Start: AVL<T>::AVL() [with T = int]
+
+2023-11-29 19:04:50,416 INFO [default] End: AVL<T>::AVL() [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Option i chosen
+
+2023-11-29 19:04:54,059 INFO [default] Start bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Start: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] End: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] End: bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Option i chosen
+
+2023-11-29 19:04:54,059 INFO [default] Start bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] End: bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Returning: 0
+
+2023-11-29 19:04:54,059 INFO [default] Start: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] End: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] right height: 0
+
+2023-11-29 19:04:54,059 INFO [default] left height: 1
+
+2023-11-29 19:04:54,059 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Returning: 0x564f2c7c90f0
+
+2023-11-29 19:04:54,059 INFO [default] Option i chosen
+
+2023-11-29 19:04:54,059 INFO [default] Start bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] End: bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Returning: 0
+
+2023-11-29 19:04:54,059 INFO [default] Start: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] End: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] right height: 1
+
+2023-11-29 19:04:54,059 INFO [default] left height: 1
+
+2023-11-29 19:04:54,059 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Returning: 0x564f2c7c90f0
+
+2023-11-29 19:04:54,059 INFO [default] Option i chosen
+
+2023-11-29 19:04:54,059 INFO [default] Start bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] End: bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] Returning: 0
+
+2023-11-29 19:04:54,059 INFO [default] Start: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] End: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,059 INFO [default] right height: 0
+
+2023-11-29 19:04:54,060 INFO [default] left height: 1
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0x564f2c7c9b90
+
+2023-11-29 19:04:54,060 INFO [default] right height: 2
+
+2023-11-29 19:04:54,060 INFO [default] left height: 1
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0x564f2c7c90f0
+
+2023-11-29 19:04:54,060 INFO [default] Option i chosen
+
+2023-11-29 19:04:54,060 INFO [default] Start bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End: bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] right height: 0
+
+2023-11-29 19:04:54,060 INFO [default] left height: 1
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0x564f2c7c9a70
+
+2023-11-29 19:04:54,060 INFO [default] right height: 2
+
+2023-11-29 19:04:54,060 INFO [default] left height: 2
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0x564f2c7c90f0
+
+2023-11-29 19:04:54,060 INFO [default] Option i chosen
+
+2023-11-29 19:04:54,060 INFO [default] Start bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End: bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] right height: 1
+
+2023-11-29 19:04:54,060 INFO [default] left height: 1
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0x564f2c7c9b90
+
+2023-11-29 19:04:54,060 INFO [default] right height: 2
+
+2023-11-29 19:04:54,060 INFO [default] left height: 2
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0x564f2c7c90f0
+
+2023-11-29 19:04:54,060 INFO [default] Option i chosen
+
+2023-11-29 19:04:54,060 INFO [default] Start bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End: bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] right height: 1
+
+2023-11-29 19:04:54,060 INFO [default] left height: 0
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0x564f2c7c9bf0
+
+2023-11-29 19:04:54,060 INFO [default] right height: 2
+
+2023-11-29 19:04:54,060 INFO [default] left height: 1
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0x564f2c7c9b90
+
+2023-11-29 19:04:54,060 INFO [default] right height: 3
+
+2023-11-29 19:04:54,060 INFO [default] left height: 2
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0x564f2c7c90f0
+
+2023-11-29 19:04:54,060 INFO [default] Option d chosen
+
+2023-11-29 19:04:54,060 INFO [default] Start bool AVL<T>::remove(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End bool AVL<T>::remove(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start bool AVL<T>::remove(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Case 1 , no child nodes
+
+2023-11-29 19:04:54,060 INFO [default] deleting a node containing 35
+
+2023-11-29 19:04:54,060 INFO [default] End bool AVL<T>::remove(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: true
+
+2023-11-29 19:04:54,060 INFO [default] Option i chosen
+
+2023-11-29 19:04:54,060 INFO [default] Start bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End: bool AVL<T>::insert(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0
+
+2023-11-29 19:04:54,060 INFO [default] Start: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode::TreeNode(T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] right height: 1
+
+2023-11-29 19:04:54,060 INFO [default] left height: 1
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0x564f2c7c9bf0
+
+2023-11-29 19:04:54,060 INFO [default] right height: 2
+
+2023-11-29 19:04:54,060 INFO [default] left height: 1
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0x564f2c7c9b90
+
+2023-11-29 19:04:54,060 INFO [default] right height: 3
+
+2023-11-29 19:04:54,060 INFO [default] left height: 1
+
+2023-11-29 19:04:54,060 INFO [default] RR scenario insertion
+
+2023-11-29 19:04:54,060 INFO [default] End: AVL<T>::TreeNode* AVL<T>::insertSubtreeAVL(TreeNode*, T) [with T = int]
+
+2023-11-29 19:04:54,060 INFO [default] Returning: 0x564f2c7c9b90
+
+2023-11-29 19:04:54,060 INFO [default] Option p chosen
+
+2023-11-29 19:04:54,060 INFO [default] Start void AVL<T>::print() [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::printSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End void AVL<T>::print() [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Option x chosen
+
+2023-11-29 19:04:54,061 INFO [default] Start: AVL<T>::~AVL() [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on left node
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on right node
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on left node
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on left node
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on right node
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on right node
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on left node
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on left node
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on right node
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on left node
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on left node
+
+2023-11-29 19:04:54,061 INFO [default] Start: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on right node
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on right node
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] Calling deallocate on right node
+
+2023-11-29 19:04:54,061 INFO [default] End: void AVL<T>::deallocateSubtree(TreeNode*) [with T = int]
+
+2023-11-29 19:04:54,061 INFO [default] End: AVL<T>::~AVL() [with T = int]
+

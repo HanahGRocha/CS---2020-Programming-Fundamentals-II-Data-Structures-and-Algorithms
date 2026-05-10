@@ -1,0 +1,265 @@
+2023-11-13 17:38:59,333 INFO [default] Start: Stack::Stack(int)
+
+2023-11-13 17:38:59,333 INFO [default] End: Stack::Stack(int)
+
+2023-11-13 17:39:04,425 INFO [default] Start: bool Stack::Push(int)
+
+2023-11-13 17:39:04,425 INFO [default] Start: bool Stack::Full()
+
+2023-11-13 17:39:04,425 INFO [default] End: bool Stack::Full()
+
+2023-11-13 17:39:04,425 INFO [default] Returning: false 
+
+2023-11-13 17:39:04,425 INFO [default] End: bool Stack::Push(int)
+
+2023-11-13 17:39:04,425 INFO [default] Returning: true 
+
+2023-11-13 17:39:04,425 INFO [default] Start: bool Stack::Push(int)
+
+2023-11-13 17:39:04,425 INFO [default] Start: bool Stack::Full()
+
+2023-11-13 17:39:04,425 INFO [default] End: bool Stack::Full()
+
+2023-11-13 17:39:04,425 INFO [default] Returning: false 
+
+2023-11-13 17:39:04,425 INFO [default] End: bool Stack::Push(int)
+
+2023-11-13 17:39:04,425 INFO [default] Returning: true 
+
+2023-11-13 17:39:04,425 INFO [default] Start: bool Stack::Push(int)
+
+2023-11-13 17:39:04,425 INFO [default] Start: bool Stack::Full()
+
+2023-11-13 17:39:04,425 INFO [default] End: bool Stack::Full()
+
+2023-11-13 17:39:04,425 INFO [default] Returning: false 
+
+2023-11-13 17:39:04,425 INFO [default] End: bool Stack::Push(int)
+
+2023-11-13 17:39:04,425 INFO [default] Returning: true 
+
+2023-11-13 17:39:04,425 INFO [default] Start: bool Stack::Push(int)
+
+2023-11-13 17:39:04,425 INFO [default] Start: bool Stack::Full()
+
+2023-11-13 17:39:04,425 INFO [default] End: bool Stack::Full()
+
+2023-11-13 17:39:04,425 INFO [default] Returning: false 
+
+2023-11-13 17:39:04,425 INFO [default] End: bool Stack::Push(int)
+
+2023-11-13 17:39:04,425 INFO [default] Returning: true 
+
+2023-11-13 17:39:04,425 INFO [default] Start: bool Stack::Push(int)
+
+2023-11-13 17:39:04,425 INFO [default] Start: bool Stack::Full()
+
+2023-11-13 17:39:04,425 INFO [default] End: bool Stack::Full()
+
+2023-11-13 17:39:04,425 INFO [default] Returning: true 
+
+2023-11-13 17:39:04,425 INFO [default] End: bool Stack::Push(int)
+
+2023-11-13 17:39:04,425 INFO [default] Returning: false 
+
+2023-11-13 17:39:04,425 INFO [default] Start: std::string Stack::ToString()
+
+2023-11-13 17:39:04,425 INFO [default] Start: int Stack::Size()
+
+2023-11-13 17:39:04,425 INFO [default] End: int Stack::Size()
+
+2023-11-13 17:39:04,425 INFO [default] Returning: 4
+
+2023-11-13 17:39:04,425 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:04,425 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:04,425 INFO [default] Returning: false 
+
+2023-11-13 17:39:04,425 INFO [default] Start: bool Stack::Full()
+
+2023-11-13 17:39:04,425 INFO [default] End: bool Stack::Full()
+
+2023-11-13 17:39:04,425 INFO [default] Returning: true 
+
+2023-11-13 17:39:04,425 INFO [default] Start: int Stack::Size()
+
+2023-11-13 17:39:04,425 INFO [default] End: int Stack::Size()
+
+2023-11-13 17:39:04,425 INFO [default] Returning: 4
+
+2023-11-13 17:39:04,425 INFO [default] End: std::string Stack::ToString()
+
+2023-11-13 17:39:04,425 INFO [default] Returning: ToString():
+TopIndex: 4
+Capacity(): 4
+Size(): 4
+Empty(): 0
+Full(): 1
+Memory Usage: 16
+data[0]:  address: 0x556c045154d0 value: 22
+data[1]:  address: 0x556c045154d4 value: 33
+data[2]:  address: 0x556c045154d8 value: 44
+data[3]:  address: 0x556c045154dc value: 55
+
+
+2023-11-13 17:39:05,504 INFO [default] Start: bool Stack::Full()
+
+2023-11-13 17:39:05,505 INFO [default] End: bool Stack::Full()
+
+2023-11-13 17:39:05,505 INFO [default] Returning: true 
+
+2023-11-13 17:39:09,304 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: false 
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Pop()
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: false 
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Pop()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: true 
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: false 
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Pop()
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: false 
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Pop()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: true 
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: false 
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Pop()
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: false 
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Pop()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: true 
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: false 
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Pop()
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: false 
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Pop()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: true 
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: true 
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: true 
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: true 
+
+2023-11-13 17:39:09,305 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:09,305 INFO [default] Returning: true 
+
+2023-11-13 17:39:12,497 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:12,497 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:12,497 INFO [default] Returning: true 
+
+2023-11-13 17:39:16,137 INFO [default] Start: bool Stack::Empty()
+
+2023-11-13 17:39:16,137 INFO [default] End: bool Stack::Empty()
+
+2023-11-13 17:39:16,137 INFO [default] Returning: true 
+
+2023-11-13 17:39:20,353 INFO [default] Start: int Stack::Capacity()
+
+2023-11-13 17:39:20,353 INFO [default] End: int Stack::Capacity()
+
+2023-11-13 17:39:20,353 INFO [default] Returning: 4
+
+2023-11-13 17:39:23,529 INFO [default] Start: int Stack::Size()
+
+2023-11-13 17:39:23,529 INFO [default] End: int Stack::Size()
+
+2023-11-13 17:39:23,529 INFO [default] Returning: 0
+
+2023-11-13 17:39:30,633 INFO [default] Start: bool Stack::Push(int)
+
+2023-11-13 17:39:30,633 INFO [default] Start: bool Stack::Full()
+
+2023-11-13 17:39:30,633 INFO [default] End: bool Stack::Full()
+
+2023-11-13 17:39:30,633 INFO [default] Returning: false 
+
+2023-11-13 17:39:30,633 INFO [default] End: bool Stack::Push(int)
+
+2023-11-13 17:39:30,633 INFO [default] Returning: true 
+
+2023-11-13 17:39:30,633 INFO [default] Start: bool Stack::Push(int)
+
+2023-11-13 17:39:30,633 INFO [default] Start: bool Stack::Full()
+
+2023-11-13 17:39:30,633 INFO [default] End: bool Stack::Full()
+
+2023-11-13 17:39:30,633 INFO [default] Returning: false 
+
+2023-11-13 17:39:30,633 INFO [default] End: bool Stack::Push(int)
+
+2023-11-13 17:39:30,633 INFO [default] Returning: true 
+
+2023-11-13 17:39:30,633 INFO [default] Start: int Stack::Size()
+
+2023-11-13 17:39:30,633 INFO [default] End: int Stack::Size()
+
+2023-11-13 17:39:30,633 INFO [default] Returning: 2
+
+2023-11-13 17:39:33,353 INFO [default] Start: Stack::~Stack()
+
+2023-11-13 17:39:33,353 INFO [default] End: Stack::~Stack()
+

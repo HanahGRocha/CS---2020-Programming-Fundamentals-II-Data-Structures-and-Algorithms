@@ -1,0 +1,120 @@
+2023-11-29 19:03:37,236 INFO [default] Start AVL<T>::AVL() [with T = int]
+
+2023-11-29 19:03:37,236 INFO [default] End AVL<T>::AVL() [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Option i chosen
+
+2023-11-29 19:03:40,460 INFO [default] Option i chosen
+
+2023-11-29 19:03:40,460 INFO [default] Option i chosen
+
+2023-11-29 19:03:40,460 INFO [default] Option i chosen
+
+2023-11-29 19:03:40,460 INFO [default] Option i chosen
+
+2023-11-29 19:03:40,460 INFO [default] Option i chosen
+
+2023-11-29 19:03:40,460 INFO [default] Option i chosen
+
+2023-11-29 19:03:40,460 INFO [default] Option d chosen
+
+2023-11-29 19:03:40,460 INFO [default] Start bool AVL<T>::remove(AVL<T>::TreeNode*, T) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Case 1 , no child nodes
+
+2023-11-29 19:03:40,460 INFO [default] deleting a node containing 35
+
+2023-11-29 19:03:40,460 INFO [default] End bool AVL<T>::remove(AVL<T>::TreeNode*, T) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Returning: true 
+
+2023-11-29 19:03:40,460 INFO [default] Option i chosen
+
+2023-11-29 19:03:40,460 INFO [default] RR scenario when inserting 65
+
+2023-11-29 19:03:40,460 INFO [default] Option p chosen
+
+2023-11-29 19:03:40,460 INFO [default] Start void AVL<T>::print() [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Start bool AVL<T>::empty() [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] End bool AVL<T>::empty() [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Returning false
+
+2023-11-29 19:03:40,460 INFO [default] Start void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Start void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Start void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] End void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Start void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] End void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] End void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Start void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Start void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] End void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Start void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] End void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] End void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] End void AVL<T>::printSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] End void AVL<T>::print() [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Option x chosen
+
+2023-11-29 19:03:40,460 INFO [default] Start AVL<T>::~AVL() [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] Start void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] calling deallocateSubtree  on the left node
+
+2023-11-29 19:03:40,460 INFO [default] Start void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] calling deallocateSubtree  on the left node
+
+2023-11-29 19:03:40,460 INFO [default] Start void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] End void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] calling deallocateSubtree  on the right node
+
+2023-11-29 19:03:40,460 INFO [default] Start void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] End void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,460 INFO [default] End void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,461 INFO [default] calling deallocateSubtree  on the right node
+
+2023-11-29 19:03:40,461 INFO [default] Start void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,461 INFO [default] calling deallocateSubtree  on the left node
+
+2023-11-29 19:03:40,461 INFO [default] Start void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,461 INFO [default] End void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,461 INFO [default] calling deallocateSubtree  on the right node
+
+2023-11-29 19:03:40,461 INFO [default] Start void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,461 INFO [default] End void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,461 INFO [default] End void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,461 INFO [default] End void AVL<T>::deallocateSubtree(AVL<T>::TreeNode*) [with T = int]
+
+2023-11-29 19:03:40,461 INFO [default] End AVL<T>::~AVL() [with T = int]
+

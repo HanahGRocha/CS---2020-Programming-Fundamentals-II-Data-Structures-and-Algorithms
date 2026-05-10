@@ -1,0 +1,660 @@
+2023-09-25 17:35:45,528 INFO [default] Start void PrintArray(const T*, int) [with T = int]
+
+2023-09-25 17:35:45,528 INFO [default] Start Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=0
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=1
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=2
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=3
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=4
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=5
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=6
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=7
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=8
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=9
+
+2023-09-25 17:35:45,528 INFO [default] End void PrintArray(const T*, int) [with T = int]
+
+2023-09-25 17:35:45,528 INFO [default] End Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,528 INFO [default] Start void FillArrayWithRandom(T*, int, T, T) [with T = int]
+
+2023-09-25 17:35:45,528 INFO [default] Start Params: 0x7fff560769a0,10,50,60
+
+2023-09-25 17:35:45,528 INFO [default] storing 51 To position 0
+
+2023-09-25 17:35:45,528 INFO [default] storing 56 To position 1
+
+2023-09-25 17:35:45,528 INFO [default] storing 54 To position 2
+
+2023-09-25 17:35:45,528 INFO [default] storing 59 To position 3
+
+2023-09-25 17:35:45,528 INFO [default] storing 54 To position 4
+
+2023-09-25 17:35:45,528 INFO [default] storing 57 To position 5
+
+2023-09-25 17:35:45,528 INFO [default] storing 51 To position 6
+
+2023-09-25 17:35:45,528 INFO [default] storing 54 To position 7
+
+2023-09-25 17:35:45,528 INFO [default] storing 51 To position 8
+
+2023-09-25 17:35:45,528 INFO [default] storing 60 To position 9
+
+2023-09-25 17:35:45,528 INFO [default] End void FillArrayWithRandom(T*, int, T, T) [with T = int]
+
+2023-09-25 17:35:45,528 INFO [default] End Params: 0x7fff560769a0,10,50,60
+
+2023-09-25 17:35:45,528 INFO [default] Start void PrintArray(const T*, int) [with T = int]
+
+2023-09-25 17:35:45,528 INFO [default] Start Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=0
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=1
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=2
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=3
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=4
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=5
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=6
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=7
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=8
+
+2023-09-25 17:35:45,528 INFO [default] Inside loop, couter=9
+
+2023-09-25 17:35:45,528 INFO [default] End void PrintArray(const T*, int) [with T = int]
+
+2023-09-25 17:35:45,528 INFO [default] End Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,528 INFO [default] Start void FillArrayWithRandom(T*, int, T, T) [with T = int]
+
+2023-09-25 17:35:45,528 INFO [default] Start Params: 0x7fff560769a4,8,500,600
+
+2023-09-25 17:35:45,529 INFO [default] storing 597 To position 0
+
+2023-09-25 17:35:45,529 INFO [default] storing 539 To position 1
+
+2023-09-25 17:35:45,529 INFO [default] storing 541 To position 2
+
+2023-09-25 17:35:45,529 INFO [default] storing 558 To position 3
+
+2023-09-25 17:35:45,529 INFO [default] storing 538 To position 4
+
+2023-09-25 17:35:45,529 INFO [default] storing 583 To position 5
+
+2023-09-25 17:35:45,529 INFO [default] storing 560 To position 6
+
+2023-09-25 17:35:45,529 INFO [default] storing 500 To position 7
+
+2023-09-25 17:35:45,529 INFO [default] End void FillArrayWithRandom(T*, int, T, T) [with T = int]
+
+2023-09-25 17:35:45,529 INFO [default] End Params: 0x7fff560769a4,8,500,600
+
+2023-09-25 17:35:45,529 INFO [default] Start void PrintArray(const T*, int) [with T = int]
+
+2023-09-25 17:35:45,529 INFO [default] Start Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=0
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=1
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=2
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=3
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=4
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=5
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=6
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=7
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=8
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=9
+
+2023-09-25 17:35:45,529 INFO [default] End void PrintArray(const T*, int) [with T = int]
+
+2023-09-25 17:35:45,529 INFO [default] End Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,529 INFO [default] Start void PrintArray(const T*, int) [with T = int]
+
+2023-09-25 17:35:45,529 INFO [default] Start Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=0
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=1
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=2
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=3
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=4
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=5
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=6
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=7
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=8
+
+2023-09-25 17:35:45,529 INFO [default] Inside loop, couter=9
+
+2023-09-25 17:35:45,529 INFO [default] End void PrintArray(const T*, int) [with T = int]
+
+2023-09-25 17:35:45,529 INFO [default] End Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,529 INFO [default] Start T LargestInArray(const T*, int) [with T = int]
+
+2023-09-25 17:35:45,529 INFO [default] Start Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,529 INFO [default] End T LargestInArray(const T*, int) [with T = int]
+
+2023-09-25 17:35:45,529 INFO [default] Returning: 597
+
+2023-09-25 17:35:45,529 INFO [default] Start T SmallestInArray(const T*, int) [with T = int]
+
+2023-09-25 17:35:45,529 INFO [default] Start Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,529 INFO [default] End T SmallestInArray(const T*, int) [with T = int]
+
+2023-09-25 17:35:45,529 INFO [default] Returning: 51
+
+2023-09-25 17:35:45,529 INFO [default] Start void SortAscending(T*, int) [with T = int]
+
+2023-09-25 17:35:45,529 INFO [default] Start Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,529 INFO [default] comparing positions0 and 1 the values are 51 and 597
+
+2023-09-25 17:35:45,529 INFO [default] comparing positions1 and 2 the values are 597 and 539
+
+2023-09-25 17:35:45,529 INFO [default] swapping the value at position 1  with the value at position 2 the values are 597and 539
+
+2023-09-25 17:35:45,529 INFO [default] comparing positions2 and 3 the values are 597 and 541
+
+2023-09-25 17:35:45,529 INFO [default] swapping the value at position 2  with the value at position 3 the values are 597and 541
+
+2023-09-25 17:35:45,529 INFO [default] comparing positions3 and 4 the values are 597 and 558
+
+2023-09-25 17:35:45,529 INFO [default] swapping the value at position 3  with the value at position 4 the values are 597and 558
+
+2023-09-25 17:35:45,529 INFO [default] comparing positions4 and 5 the values are 597 and 538
+
+2023-09-25 17:35:45,529 INFO [default] swapping the value at position 4  with the value at position 5 the values are 597and 538
+
+2023-09-25 17:35:45,529 INFO [default] comparing positions5 and 6 the values are 597 and 583
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 5  with the value at position 6 the values are 597and 583
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions6 and 7 the values are 597 and 560
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 6  with the value at position 7 the values are 597and 560
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions7 and 8 the values are 597 and 500
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 7  with the value at position 8 the values are 597and 500
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions8 and 9 the values are 597 and 60
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 8  with the value at position 9 the values are 597and 60
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions0 and 1 the values are 51 and 539
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions1 and 2 the values are 539 and 541
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions2 and 3 the values are 541 and 558
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions3 and 4 the values are 558 and 538
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 3  with the value at position 4 the values are 558and 538
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions4 and 5 the values are 558 and 583
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions5 and 6 the values are 583 and 560
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 5  with the value at position 6 the values are 583and 560
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions6 and 7 the values are 583 and 500
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 6  with the value at position 7 the values are 583and 500
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions7 and 8 the values are 583 and 60
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 7  with the value at position 8 the values are 583and 60
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions8 and 9 the values are 583 and 597
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions0 and 1 the values are 51 and 539
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions1 and 2 the values are 539 and 541
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions2 and 3 the values are 541 and 538
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 2  with the value at position 3 the values are 541and 538
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions3 and 4 the values are 541 and 558
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions4 and 5 the values are 558 and 560
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions5 and 6 the values are 560 and 500
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 5  with the value at position 6 the values are 560and 500
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions6 and 7 the values are 560 and 60
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 6  with the value at position 7 the values are 560and 60
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions7 and 8 the values are 560 and 583
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions8 and 9 the values are 583 and 597
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions0 and 1 the values are 51 and 539
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions1 and 2 the values are 539 and 538
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 1  with the value at position 2 the values are 539and 538
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions2 and 3 the values are 539 and 541
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions3 and 4 the values are 541 and 558
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions4 and 5 the values are 558 and 500
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 4  with the value at position 5 the values are 558and 500
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions5 and 6 the values are 558 and 60
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 5  with the value at position 6 the values are 558and 60
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions6 and 7 the values are 558 and 560
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions7 and 8 the values are 560 and 583
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions8 and 9 the values are 583 and 597
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions0 and 1 the values are 51 and 538
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions1 and 2 the values are 538 and 539
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions2 and 3 the values are 539 and 541
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions3 and 4 the values are 541 and 500
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 3  with the value at position 4 the values are 541and 500
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions4 and 5 the values are 541 and 60
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 4  with the value at position 5 the values are 541and 60
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions5 and 6 the values are 541 and 558
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions6 and 7 the values are 558 and 560
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions7 and 8 the values are 560 and 583
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions8 and 9 the values are 583 and 597
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions0 and 1 the values are 51 and 538
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions1 and 2 the values are 538 and 539
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions2 and 3 the values are 539 and 500
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 2  with the value at position 3 the values are 539and 500
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions3 and 4 the values are 539 and 60
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 3  with the value at position 4 the values are 539and 60
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions4 and 5 the values are 539 and 541
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions5 and 6 the values are 541 and 558
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions6 and 7 the values are 558 and 560
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions7 and 8 the values are 560 and 583
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions8 and 9 the values are 583 and 597
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions0 and 1 the values are 51 and 538
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions1 and 2 the values are 538 and 500
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 1  with the value at position 2 the values are 538and 500
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions2 and 3 the values are 538 and 60
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 2  with the value at position 3 the values are 538and 60
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions3 and 4 the values are 538 and 539
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions4 and 5 the values are 539 and 541
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions5 and 6 the values are 541 and 558
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions6 and 7 the values are 558 and 560
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions7 and 8 the values are 560 and 583
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions8 and 9 the values are 583 and 597
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions0 and 1 the values are 51 and 500
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions1 and 2 the values are 500 and 60
+
+2023-09-25 17:35:45,530 INFO [default] swapping the value at position 1  with the value at position 2 the values are 500and 60
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions2 and 3 the values are 500 and 538
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions3 and 4 the values are 538 and 539
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions4 and 5 the values are 539 and 541
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions5 and 6 the values are 541 and 558
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions6 and 7 the values are 558 and 560
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions7 and 8 the values are 560 and 583
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions8 and 9 the values are 583 and 597
+
+2023-09-25 17:35:45,530 INFO [default] comparing positions0 and 1 the values are 51 and 60
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions1 and 2 the values are 60 and 500
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions2 and 3 the values are 500 and 538
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions3 and 4 the values are 538 and 539
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions4 and 5 the values are 539 and 541
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions5 and 6 the values are 541 and 558
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions6 and 7 the values are 558 and 560
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions7 and 8 the values are 560 and 583
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions8 and 9 the values are 583 and 597
+
+2023-09-25 17:35:45,531 INFO [default] End void SortAscending(T*, int) [with T = int]
+
+2023-09-25 17:35:45,531 INFO [default] End Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,531 INFO [default] Start void SortDescending(T*, int) [with T = int]
+
+2023-09-25 17:35:45,531 INFO [default] Start Params: 0x7fff560769a0,10
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 0 and 1 the values are 51 and 60 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 0  with the value at position 1 the values are 51 and 60
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 1 and 2 the values are 51 and 500 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 1  with the value at position 2 the values are 51 and 500
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 2 and 3 the values are 51 and 538 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 2  with the value at position 3 the values are 51 and 538
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 3 and 4 the values are 51 and 539 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 3  with the value at position 4 the values are 51 and 539
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 4 and 5 the values are 51 and 541 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 4  with the value at position 5 the values are 51 and 541
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 5 and 6 the values are 51 and 558 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 5  with the value at position 6 the values are 51 and 558
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 6 and 7 the values are 51 and 560 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 6  with the value at position 7 the values are 51 and 560
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 7 and 8 the values are 51 and 583 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 7  with the value at position 8 the values are 51 and 583
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 8 and 9 the values are 51 and 597 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 8  with the value at position 9 the values are 51 and 597
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 0 and 1 the values are 60 and 500 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 0  with the value at position 1 the values are 60 and 500
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 1 and 2 the values are 60 and 538 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 1  with the value at position 2 the values are 60 and 538
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 2 and 3 the values are 60 and 539 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 2  with the value at position 3 the values are 60 and 539
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 3 and 4 the values are 60 and 541 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 3  with the value at position 4 the values are 60 and 541
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 4 and 5 the values are 60 and 558 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 4  with the value at position 5 the values are 60 and 558
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 5 and 6 the values are 60 and 560 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 5  with the value at position 6 the values are 60 and 560
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 6 and 7 the values are 60 and 583 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 6  with the value at position 7 the values are 60 and 583
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 7 and 8 the values are 60 and 597 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 7  with the value at position 8 the values are 60 and 597
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 8 and 9 the values are 60 and 51 
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 0 and 1 the values are 500 and 538 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 0  with the value at position 1 the values are 500 and 538
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 1 and 2 the values are 500 and 539 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 1  with the value at position 2 the values are 500 and 539
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 2 and 3 the values are 500 and 541 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 2  with the value at position 3 the values are 500 and 541
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 3 and 4 the values are 500 and 558 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 3  with the value at position 4 the values are 500 and 558
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 4 and 5 the values are 500 and 560 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 4  with the value at position 5 the values are 500 and 560
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 5 and 6 the values are 500 and 583 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 5  with the value at position 6 the values are 500 and 583
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 6 and 7 the values are 500 and 597 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 6  with the value at position 7 the values are 500 and 597
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 7 and 8 the values are 500 and 60 
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 8 and 9 the values are 60 and 51 
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 0 and 1 the values are 538 and 539 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 0  with the value at position 1 the values are 538 and 539
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 1 and 2 the values are 538 and 541 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 1  with the value at position 2 the values are 538 and 541
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 2 and 3 the values are 538 and 558 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 2  with the value at position 3 the values are 538 and 558
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 3 and 4 the values are 538 and 560 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 3  with the value at position 4 the values are 538 and 560
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 4 and 5 the values are 538 and 583 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 4  with the value at position 5 the values are 538 and 583
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 5 and 6 the values are 538 and 597 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 5  with the value at position 6 the values are 538 and 597
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 6 and 7 the values are 538 and 500 
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 7 and 8 the values are 500 and 60 
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 8 and 9 the values are 60 and 51 
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 0 and 1 the values are 539 and 541 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 0  with the value at position 1 the values are 539 and 541
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 1 and 2 the values are 539 and 558 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 1  with the value at position 2 the values are 539 and 558
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 2 and 3 the values are 539 and 560 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 2  with the value at position 3 the values are 539 and 560
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 3 and 4 the values are 539 and 583 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 3  with the value at position 4 the values are 539 and 583
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 4 and 5 the values are 539 and 597 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 4  with the value at position 5 the values are 539 and 597
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 5 and 6 the values are 539 and 538 
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 6 and 7 the values are 538 and 500 
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 7 and 8 the values are 500 and 60 
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 8 and 9 the values are 60 and 51 
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 0 and 1 the values are 541 and 558 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 0  with the value at position 1 the values are 541 and 558
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 1 and 2 the values are 541 and 560 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 1  with the value at position 2 the values are 541 and 560
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 2 and 3 the values are 541 and 583 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 2  with the value at position 3 the values are 541 and 583
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 3 and 4 the values are 541 and 597 
+
+2023-09-25 17:35:45,531 INFO [default] swapping the value at position 3  with the value at position 4 the values are 541 and 597
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 4 and 5 the values are 541 and 539 
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 5 and 6 the values are 539 and 538 
+
+2023-09-25 17:35:45,531 INFO [default] comparing positions 6 and 7 the values are 538 and 500 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 7 and 8 the values are 500 and 60 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 8 and 9 the values are 60 and 51 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 0 and 1 the values are 558 and 560 
+
+2023-09-25 17:35:45,532 INFO [default] swapping the value at position 0  with the value at position 1 the values are 558 and 560
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 1 and 2 the values are 558 and 583 
+
+2023-09-25 17:35:45,532 INFO [default] swapping the value at position 1  with the value at position 2 the values are 558 and 583
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 2 and 3 the values are 558 and 597 
+
+2023-09-25 17:35:45,532 INFO [default] swapping the value at position 2  with the value at position 3 the values are 558 and 597
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 3 and 4 the values are 558 and 541 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 4 and 5 the values are 541 and 539 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 5 and 6 the values are 539 and 538 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 6 and 7 the values are 538 and 500 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 7 and 8 the values are 500 and 60 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 8 and 9 the values are 60 and 51 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 0 and 1 the values are 560 and 583 
+
+2023-09-25 17:35:45,532 INFO [default] swapping the value at position 0  with the value at position 1 the values are 560 and 583
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 1 and 2 the values are 560 and 597 
+
+2023-09-25 17:35:45,532 INFO [default] swapping the value at position 1  with the value at position 2 the values are 560 and 597
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 2 and 3 the values are 560 and 558 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 3 and 4 the values are 558 and 541 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 4 and 5 the values are 541 and 539 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 5 and 6 the values are 539 and 538 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 6 and 7 the values are 538 and 500 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 7 and 8 the values are 500 and 60 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 8 and 9 the values are 60 and 51 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 0 and 1 the values are 583 and 597 
+
+2023-09-25 17:35:45,532 INFO [default] swapping the value at position 0  with the value at position 1 the values are 583 and 597
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 1 and 2 the values are 583 and 560 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 2 and 3 the values are 560 and 558 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 3 and 4 the values are 558 and 541 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 4 and 5 the values are 541 and 539 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 5 and 6 the values are 539 and 538 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 6 and 7 the values are 538 and 500 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 7 and 8 the values are 500 and 60 
+
+2023-09-25 17:35:45,532 INFO [default] comparing positions 8 and 9 the values are 60 and 51 
+
+2023-09-25 17:35:45,532 INFO [default] End void SortDescending(T*, int) [with T = int]
+
+2023-09-25 17:35:45,532 INFO [default] End Params: 0x7fff560769a0,10
+

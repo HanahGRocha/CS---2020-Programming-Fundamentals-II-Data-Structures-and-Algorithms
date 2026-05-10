@@ -1,0 +1,146 @@
+2023-09-11 18:41:14,400 INFO [default] Start T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] End T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] Returning 3
+
+2023-09-11 18:41:14,400 INFO [default] Start T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] End T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] Returning 3
+
+2023-09-11 18:41:14,400 INFO [default] Start T GetLarger(T, T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] Start T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] End T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] Returning 2
+
+2023-09-11 18:41:14,400 INFO [default] Start T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] End T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] Returning 3
+
+2023-09-11 18:41:14,400 INFO [default] End T GetLarger(T, T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] Returning 3
+
+2023-09-11 18:41:14,400 INFO [default] Start T GetLarger(T, T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] Start T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] End T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] Returning 3
+
+2023-09-11 18:41:14,400 INFO [default] Start T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] End T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,400 INFO [default] Returning 3
+
+2023-09-11 18:41:14,400 INFO [default] End T GetLarger(T, T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 3
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetLarger(T, T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] End T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 3
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] End T GetLarger(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 3
+
+2023-09-11 18:41:14,401 INFO [default] End T GetLarger(T, T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 3
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] End T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 2
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] End T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 2
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetSmaller(T, T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] End T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 1
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] End T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 1
+
+2023-09-11 18:41:14,401 INFO [default] End T GetSmaller(T, T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 1
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetSmaller(T, T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] End T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 2
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] End T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 1
+
+2023-09-11 18:41:14,401 INFO [default] End T GetSmaller(T, T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 1
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetSmaller(T, T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] End T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 2
+
+2023-09-11 18:41:14,401 INFO [default] Start T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] End T GetSmaller(T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 1
+
+2023-09-11 18:41:14,401 INFO [default] End T GetSmaller(T, T, T) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 1
+
+2023-09-11 18:41:14,401 INFO [default] Start void SwapValues(T&, T&) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] End void SwapValues(T&, T&) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 200,100
+
+2023-09-11 18:41:14,401 INFO [default] Start void SwapValues(T&, T&) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] End void SwapValues(T&, T&) [with T = int]
+
+2023-09-11 18:41:14,401 INFO [default] Returning 100,200
+
+2023-09-11 18:41:14,401 INFO [default] Start void PromptForValue(std::string, T&) [with T = int; std::string = std::__cxx11::basic_string<char>]
+

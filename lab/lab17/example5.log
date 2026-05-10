@@ -1,0 +1,477 @@
+2023-10-25 18:38:47,494 INFO [default] Start Queue<T>::Queue(unsigned int) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,494 INFO [default] End Queue<T>::Queue(unsigned int) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,494 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,494 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,494 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,494 INFO [default] Returning: 1
+
+2023-10-25 18:38:47,494 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,494 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,494 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,494 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 
+front_index:0
+back_index: 0
+capacity:5
+empty(): true
+full(): false
+memory usage 212
+
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Parameter: Homer
+
+2023-10-25 18:38:47,495 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] storing the value into index 0
+
+2023-10-25 18:38:47,495 INFO [default] incrementing back_index 
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: true
+
+2023-10-25 18:38:47,495 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 
+front_index:0
+back_index: 1
+capacity:5
+empty(): false
+full(): false
+memory usage 212
+data[0]: address: 0x557e8ec25708 value: Homer
+
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Parameter: Marge
+
+2023-10-25 18:38:47,495 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] storing the value into index 1
+
+2023-10-25 18:38:47,495 INFO [default] incrementing back_index 
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: true
+
+2023-10-25 18:38:47,495 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 
+front_index:0
+back_index: 2
+capacity:5
+empty(): false
+full(): false
+memory usage 212
+data[0]: address: 0x557e8ec25708 value: Homer
+data[1]: address: 0x557e8ec25728 value: Marge
+
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Parameter: Apu
+
+2023-10-25 18:38:47,495 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] storing the value into index 2
+
+2023-10-25 18:38:47,495 INFO [default] incrementing back_index 
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: true
+
+2023-10-25 18:38:47,495 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 
+front_index:0
+back_index: 3
+capacity:5
+empty(): false
+full(): false
+memory usage 212
+data[0]: address: 0x557e8ec25708 value: Homer
+data[1]: address: 0x557e8ec25728 value: Marge
+data[2]: address: 0x557e8ec25748 value: Apu
+
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Parameter: Principal Skinner
+
+2023-10-25 18:38:47,495 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] storing the value into index 3
+
+2023-10-25 18:38:47,495 INFO [default] incrementing back_index 
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: true
+
+2023-10-25 18:38:47,495 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 
+front_index:0
+back_index: 4
+capacity:5
+empty(): false
+full(): false
+memory usage 212
+data[0]: address: 0x557e8ec25708 value: Homer
+data[1]: address: 0x557e8ec25728 value: Marge
+data[2]: address: 0x557e8ec25748 value: Apu
+data[3]: address: 0x557e8ec25768 value: Principal Skinner
+
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Parameter: Patty
+
+2023-10-25 18:38:47,495 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] storing the value into index 4
+
+2023-10-25 18:38:47,495 INFO [default] incrementing back_index 
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: true
+
+2023-10-25 18:38:47,495 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,495 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 1
+
+2023-10-25 18:38:47,495 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,495 INFO [default] Returning: 
+front_index:0
+back_index: 5
+capacity:5
+empty(): false
+full(): true
+memory usage 212
+data[0]: address: 0x557e8ec25708 value: Homer
+data[1]: address: 0x557e8ec25728 value: Marge
+data[2]: address: 0x557e8ec25748 value: Apu
+data[3]: address: 0x557e8ec25768 value: Principal Skinner
+data[4]: address: 0x557e8ec25788 value: Patty
+
+
+2023-10-25 18:38:47,496 INFO [default] Start T Queue<T>::peekFront() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] End T Queue<T>::peekFront() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: Homer
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: true
+
+2023-10-25 18:38:47,496 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 
+front_index:1
+back_index: 5
+capacity:5
+empty(): false
+full(): false
+memory usage 212
+data[1]: address: 0x557e8ec25728 value: Marge
+data[2]: address: 0x557e8ec25748 value: Apu
+data[3]: address: 0x557e8ec25768 value: Principal Skinner
+data[4]: address: 0x557e8ec25788 value: Patty
+
+
+2023-10-25 18:38:47,496 INFO [default] Start T Queue<T>::peekFront() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] End T Queue<T>::peekFront() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: Marge
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::deQueue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: true
+
+2023-10-25 18:38:47,496 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 
+front_index:2
+back_index: 5
+capacity:5
+empty(): false
+full(): false
+memory usage 212
+data[2]: address: 0x557e8ec25748 value: Apu
+data[3]: address: 0x557e8ec25768 value: Principal Skinner
+data[4]: address: 0x557e8ec25788 value: Patty
+
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Parameter: Selma
+
+2023-10-25 18:38:47,496 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] storing the value into index 5
+
+2023-10-25 18:38:47,496 INFO [default] incrementing back_index 
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: true
+
+2023-10-25 18:38:47,496 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 
+front_index:2
+back_index: 0
+capacity:5
+empty(): false
+full(): false
+memory usage 212
+data[2]: address: 0x557e8ec25748 value: Apu
+data[3]: address: 0x557e8ec25768 value: Principal Skinner
+data[4]: address: 0x557e8ec25788 value: Patty
+data[5]: address: 0x557e8ec257a8 value: Selma
+
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Parameter: Groundskeeper Willy
+
+2023-10-25 18:38:47,496 INFO [default] Testing to see if the queue is full
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] storing the value into index 0
+
+2023-10-25 18:38:47,496 INFO [default] incrementing back_index 
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::enQueue(T) [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: true
+
+2023-10-25 18:38:47,496 INFO [default] Start std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::empty() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 0
+
+2023-10-25 18:38:47,496 INFO [default] Start bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End bool Queue<T>::full() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 1
+
+2023-10-25 18:38:47,496 INFO [default] End std::string Queue<T>::ToString() [with T = std::__cxx11::basic_string<char>; std::string = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] Returning: 
+front_index:2
+back_index: 1
+capacity:5
+empty(): false
+full(): true
+memory usage 212
+data[2]: address: 0x557e8ec25748 value: Apu
+data[3]: address: 0x557e8ec25768 value: Principal Skinner
+data[4]: address: 0x557e8ec25788 value: Patty
+data[5]: address: 0x557e8ec257a8 value: Selma
+data[0]: address: 0x557e8ec25708 value: Groundskeeper Willy
+
+
+2023-10-25 18:38:47,496 INFO [default] Start Queue<T>::~Queue() [with T = std::__cxx11::basic_string<char>]
+
+2023-10-25 18:38:47,496 INFO [default] End Queue<T>::~Queue() [with T = std::__cxx11::basic_string<char>]
+

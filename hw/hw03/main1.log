@@ -1,0 +1,192 @@
+2023-09-18 18:40:01,063 INFO [default] Start: T Difference(T, T) [with T = int]
+
+2023-09-18 18:40:01,063 INFO [default] Start Params: 25, 20
+
+2023-09-18 18:40:01,063 INFO [default] End: T Difference(T, T) [with T = int]
+
+2023-09-18 18:40:01,063 INFO [default] End Returning: 5
+
+2023-09-18 18:40:01,063 INFO [default] Start: T Difference(T, T) [with T = int]
+
+2023-09-18 18:40:01,063 INFO [default] Start Params: 15, 30
+
+2023-09-18 18:40:01,063 INFO [default] End: T Difference(T, T) [with T = int]
+
+2023-09-18 18:40:01,063 INFO [default] End Returning: Invalid Result
+
+2023-09-18 18:40:01,063 INFO [default] Start: T Difference(T, T) [with T = int]
+
+2023-09-18 18:40:01,063 INFO [default] Start Params: 50, 25
+
+2023-09-18 18:40:01,063 INFO [default] End: T Difference(T, T) [with T = int]
+
+2023-09-18 18:40:01,063 INFO [default] End Returning: 25
+
+2023-09-18 18:40:01,063 INFO [default] Start: T Difference(T, T) [with T = double]
+
+2023-09-18 18:40:01,063 INFO [default] Start Params: 2.5, 2
+
+2023-09-18 18:40:01,063 INFO [default] End: T Difference(T, T) [with T = double]
+
+2023-09-18 18:40:01,063 INFO [default] End Returning: 0.5
+
+2023-09-18 18:40:01,063 INFO [default] Start: T Difference(T, T) [with T = double]
+
+2023-09-18 18:40:01,063 INFO [default] Start Params: 5.5, 7
+
+2023-09-18 18:40:01,063 INFO [default] End: T Difference(T, T) [with T = double]
+
+2023-09-18 18:40:01,063 INFO [default] End Returning: Invalid Result
+
+2023-09-18 18:40:01,063 INFO [default] Start: T Difference(T, T) [with T = double]
+
+2023-09-18 18:40:01,063 INFO [default] Start Params: 4.2, 3
+
+2023-09-18 18:40:01,063 INFO [default] End: T Difference(T, T) [with T = double]
+
+2023-09-18 18:40:01,063 INFO [default] End Returning: 1.2
+
+2023-09-18 18:40:01,063 INFO [default] Start: void Difference(T, T, T&) [with T = int]
+
+2023-09-18 18:40:01,063 INFO [default] Start Params: 25, 20, 25
+
+2023-09-18 18:40:01,063 INFO [default] End: void Difference(T, T, T&) [with T = int]
+
+2023-09-18 18:40:01,063 INFO [default] End Params: 25, 20, 5
+
+2023-09-18 18:40:01,063 INFO [default] Start: void Difference(T, T, T&) [with T = int]
+
+2023-09-18 18:40:01,063 INFO [default] Start Params: 15, 30, 5
+
+2023-09-18 18:40:01,063 INFO [default] End: void Difference(T, T, T&) [with T = int]
+
+2023-09-18 18:40:01,063 INFO [default] End Returning: Invalid Result
+
+2023-09-18 18:40:01,063 INFO [default] Start: void Difference(T, T, T&) [with T = int]
+
+2023-09-18 18:40:01,063 INFO [default] Start Params: 50, 25, 5
+
+2023-09-18 18:40:01,063 INFO [default] End: void Difference(T, T, T&) [with T = int]
+
+2023-09-18 18:40:01,063 INFO [default] End Params: 50, 25, 25
+
+2023-09-18 18:40:01,063 INFO [default] Start: void Difference(T, T, T&) [with T = double]
+
+2023-09-18 18:40:01,063 INFO [default] Start Params: 2.5, 2, 1.2
+
+2023-09-18 18:40:01,064 INFO [default] End: void Difference(T, T, T&) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] End Params: 2.5, 2, 0.5
+
+2023-09-18 18:40:01,064 INFO [default] Start: void Difference(T, T, T&) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 5.5, 7, 0.5
+
+2023-09-18 18:40:01,064 INFO [default] End: void Difference(T, T, T&) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] End Returning: Invalid Result
+
+2023-09-18 18:40:01,064 INFO [default] Start: void Difference(T, T, T&) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 1.5, 3, 0.5
+
+2023-09-18 18:40:01,064 INFO [default] End: void Difference(T, T, T&) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] End Returning: Invalid Result
+
+2023-09-18 18:40:01,064 INFO [default] Start: bool IsBetween(T, T, T) [with T = int]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 5, 1, 10
+
+2023-09-18 18:40:01,064 INFO [default] End: bool IsBetween(T, T, T) [with T = int]
+
+2023-09-18 18:40:01,064 INFO [default] End Returning: true
+
+2023-09-18 18:40:01,064 INFO [default] Start: bool IsBetween(T, T, T) [with T = int]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 37, 1, 10
+
+2023-09-18 18:40:01,064 INFO [default] End: bool IsBetween(T, T, T) [with T = int]
+
+2023-09-18 18:40:01,064 INFO [default] End Returning: true
+
+2023-09-18 18:40:01,064 INFO [default] Start: bool IsBetween(T, T, T) [with T = int]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 5, 10, 1
+
+2023-09-18 18:40:01,064 INFO [default] End: bool IsBetween(T, T, T) [with T = int]
+
+2023-09-18 18:40:01,064 INFO [default] End Returning: Out Of Range
+
+2023-09-18 18:40:01,064 INFO [default] Start: bool IsBetween(T, T, T) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 5, 1, 10
+
+2023-09-18 18:40:01,064 INFO [default] End: bool IsBetween(T, T, T) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] End Returning: true
+
+2023-09-18 18:40:01,064 INFO [default] Start: bool IsBetween(T, T, T) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 25, 1, 10
+
+2023-09-18 18:40:01,064 INFO [default] End: bool IsBetween(T, T, T) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] End Returning: true
+
+2023-09-18 18:40:01,064 INFO [default] Start: bool IsBetween(T, T, T) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 55, 10, 1
+
+2023-09-18 18:40:01,064 INFO [default] End: bool IsBetween(T, T, T) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] End Returning: true
+
+2023-09-18 18:40:01,064 INFO [default] Start: void IsBetween(T, T, T, bool&) [with T = int]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 5, 1, 10, 1
+
+2023-09-18 18:40:01,064 INFO [default] End: void IsBetween(T, T, T, bool&) [with T = int]
+
+2023-09-18 18:40:01,064 INFO [default] End Params: 5, 1, 10, true
+
+2023-09-18 18:40:01,064 INFO [default] Start: void IsBetween(T, T, T, bool&) [with T = int]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 25, 1, 10, 1
+
+2023-09-18 18:40:01,064 INFO [default] End: void IsBetween(T, T, T, bool&) [with T = int]
+
+2023-09-18 18:40:01,064 INFO [default] End Params: 25, 1, 10, false
+
+2023-09-18 18:40:01,064 INFO [default] Start: void IsBetween(T, T, T, bool&) [with T = int]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 5, 10, 1, 0
+
+2023-09-18 18:40:01,064 INFO [default] End: void IsBetween(T, T, T, bool&) [with T = int]
+
+2023-09-18 18:40:01,064 INFO [default] End Returning: Out Of Range
+
+2023-09-18 18:40:01,064 INFO [default] Start: void IsBetween(T, T, T, bool&) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 5, 1, 10, 0
+
+2023-09-18 18:40:01,064 INFO [default] End: void IsBetween(T, T, T, bool&) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] End Params: 5, 1, 10, true
+
+2023-09-18 18:40:01,064 INFO [default] Start: void IsBetween(T, T, T, bool&) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 25.5, 1, 10, 1
+
+2023-09-18 18:40:01,064 INFO [default] End: void IsBetween(T, T, T, bool&) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] End Params: 25.5, 1, 10, false
+
+2023-09-18 18:40:01,064 INFO [default] Start: void IsBetween(T, T, T, bool&) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] Start Params: 5, 10, 1, 0
+
+2023-09-18 18:40:01,064 INFO [default] End: void IsBetween(T, T, T, bool&) [with T = double]
+
+2023-09-18 18:40:01,064 INFO [default] End Returning: Out Of Range
+

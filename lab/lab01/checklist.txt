@@ -1,0 +1,27 @@
+Please read and then type yes after each of the following statements 
+
+
+I have read the syllabus.
+Yes.
+
+I understand that assignments are due at a specific time, I will do my best to get them done on time. If I need more time to complete them I will as the instructor about an extenstion before it is due.
+Yes.
+
+
+I understand that every file that I put in my ~/assignments directory is there to be graded. All the additions to the files provided for me will be my own original work. I also understand that putting code in the files that I did not write myself or that I shared with anyone else may result in a failing grade for the entire course, not just that particualar assignment.
+Yes.
+
+
+I understand that I am to type exit when done working in the terminal. I understand that simply closing the terminal without typing exit will result in my labs or homework not being avaiable for grading. 
+Yes.
+
+If I am having issues I will reach out to my instructor of assistance.
+Yes.
+
+
+
+
+
+
+
+
